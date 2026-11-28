@@ -1,0 +1,2763 @@
+{
+  "codec_version": "postgresql-17.source-type-mapping.v3",
+  "columns": [
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "id",
+      "native_type": "bigint",
+      "nullable": false,
+      "ordinal": 0,
+      "primary_key_ordinal": 0,
+      "source_type_identity": "postgresql.pg_type.v1:20:pg_catalog.int8:46f73e4f4146e1c92bbb1e2c4f6a4e0d69c8045bb3f7ebed678bab275852b00d",
+      "unique_constraint_member": true
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "charset": "UTF8",
+        "family": "text",
+        "length_unit": "characters"
+      },
+      "name": "internal_char",
+      "native_type": "\"char\"",
+      "nullable": true,
+      "ordinal": 1,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:18:pg_catalog.char:dd00186cb470d9f668e245635acd38dddbf6fc4002e284cc45b88d798cb99a47",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "charset": "UTF8",
+        "family": "text",
+        "length_unit": "characters"
+      },
+      "name": "name_value",
+      "native_type": "name",
+      "nullable": true,
+      "ordinal": 2,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:19:pg_catalog.name:0eb91fff08ca42129e2b174740c972d1cb5ad1ad75a47dc736ae4f86ea2293a9",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "boolean"
+      },
+      "name": "boolean_value",
+      "native_type": "boolean",
+      "nullable": true,
+      "ordinal": 3,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:16:pg_catalog.bool:697330b8c3e6aaffea6b1f5c3769e9c5542440e9050bb5c06140de2ad5508403",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 16,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "smallint_value",
+      "native_type": "smallint",
+      "nullable": true,
+      "ordinal": 4,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:21:pg_catalog.int2:ac38b8f4e43785ebc7c57920f69831d3b48b0e49752432772f584fee249cd7e4",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "integer_value",
+      "native_type": "integer",
+      "nullable": true,
+      "ordinal": 5,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:23:pg_catalog.int4:7921b3973c1241e3fbc3e494a37c081d6d72b10f610ad00f65accefcc90c1a99",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "bigint_value",
+      "native_type": "bigint",
+      "nullable": true,
+      "ordinal": 6,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:20:pg_catalog.int8:46f73e4f4146e1c92bbb1e2c4f6a4e0d69c8045bb3f7ebed678bab275852b00d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 30,
+        "scale": 6
+      },
+      "name": "numeric_value",
+      "native_type": "numeric(30,6)",
+      "nullable": true,
+      "ordinal": 7,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1700:pg_catalog.numeric:5220c5e8218ee3e950720d655d4a5f45c42c1e26357947d60cc1561a1cdc38ba",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 10,
+        "scale": -2
+      },
+      "name": "negative_scale_numeric",
+      "native_type": "numeric(10,-2)",
+      "nullable": true,
+      "ordinal": 8,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1700:pg_catalog.numeric:5220c5e8218ee3e950720d655d4a5f45c42c1e26357947d60cc1561a1cdc38ba",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "float"
+      },
+      "name": "real_value",
+      "native_type": "real",
+      "nullable": true,
+      "ordinal": 9,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:700:pg_catalog.float4:d37278aabbcfc03b3fc06abb04798aec72ef256cd586a67c9efb97fa449f128c",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "float"
+      },
+      "name": "double_value",
+      "native_type": "double precision",
+      "nullable": true,
+      "ordinal": 10,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:701:pg_catalog.float8:9598e45ef707f24813d1ad327ee1cc8ba7cf629ff5bfc69bdbb8d4f95906850a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.money",
+        "source_definition_digest": "sha256:9de759a7a9d7555629d4807f8870320af8f91f7b0338b9beb340948d068c1f97"
+      },
+      "name": "money_value",
+      "native_type": "money",
+      "nullable": true,
+      "ordinal": 11,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:790:pg_catalog.money:9de759a7a9d7555629d4807f8870320af8f91f7b0338b9beb340948d068c1f97",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "charset": "UTF8",
+        "family": "text",
+        "length_unit": "characters"
+      },
+      "name": "text_value",
+      "native_type": "text",
+      "nullable": true,
+      "ordinal": 12,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:25:pg_catalog.text:5823306e5a49c98ba5b31c7eb432ee2c7cc6c0a8e63039a1686c298a3b234d01",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "charset": "UTF8",
+        "family": "text",
+        "length_unit": "characters",
+        "max_length": 255
+      },
+      "name": "varchar_value",
+      "native_type": "character varying(255)",
+      "nullable": true,
+      "ordinal": 13,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1043:pg_catalog.varchar:fbdf431e6db83f90463ef2f4caf11865b5998aa2d6f738837ace7d364e634236",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "charset": "UTF8",
+        "family": "text",
+        "length_unit": "characters",
+        "max_length": 8
+      },
+      "name": "bpchar_value",
+      "native_type": "character(8)",
+      "nullable": true,
+      "ordinal": 14,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1042:pg_catalog.bpchar:938cce9e4f3845397201b7c7930370816cc9bc60474f658a2ca1ae16e34bbf2b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary"
+      },
+      "name": "bytea_value",
+      "native_type": "bytea",
+      "nullable": true,
+      "ordinal": 15,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:17:pg_catalog.bytea:24f7ead27b7e24bb7f393e113a5c519177d830f4d5fd70e0e2113f027cd07ce4",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "bit_string",
+        "length": 8
+      },
+      "name": "bit_value",
+      "native_type": "bit(8)",
+      "nullable": true,
+      "ordinal": 16,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1560:pg_catalog.bit:59845f31b40adf1d934281f8ea000334cf2e5f9256ccea4cec874d37f35a0e53",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "variable_bit_string",
+        "max_length": 64
+      },
+      "name": "varbit_value",
+      "native_type": "bit varying(64)",
+      "nullable": true,
+      "ordinal": 17,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1562:pg_catalog.varbit:7ecfefadc87695e880fa661f1900da7de65024a0bb9b7f2bb59d06b87b1d1a21",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "date"
+      },
+      "name": "date_value",
+      "native_type": "date",
+      "nullable": true,
+      "ordinal": 18,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1082:pg_catalog.date:b9e491629c3265c1b417de1f1ef49e10b9b41ecbbf7607a9ebb921bc74056951",
+      "unique_constraint_member": false,
+      "value_domain": "date_years_minus4713_to5874897_or_infinity"
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "local_time",
+        "fractional_precision": 6
+      },
+      "name": "time_value",
+      "native_type": "time(6) without time zone",
+      "nullable": true,
+      "ordinal": 19,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1083:pg_catalog.time:68653b33fe79bb07e678eff42e0b720f9a55a1e3b28a927cb562fc3003ece54b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "offset_time",
+        "fractional_precision": 6
+      },
+      "name": "timetz_value",
+      "native_type": "time(6) with time zone",
+      "nullable": true,
+      "ordinal": 20,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1266:pg_catalog.timetz:82d10b64427464a52d6cf260ddca38830cfaeeea42d11f733b3498d21925d173",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "local_datetime",
+        "fractional_precision": 6
+      },
+      "name": "timestamp_value",
+      "native_type": "timestamp(6) without time zone",
+      "nullable": true,
+      "ordinal": 21,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1114:pg_catalog.timestamp:5ec73be58280c9a12802f22b4fd0610b11994757351c27a4e8f6be487be66a3f",
+      "unique_constraint_member": false,
+      "value_domain": "local_datetime_years_minus4713_to294276_or_infinity"
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "instant",
+        "fractional_precision": 6
+      },
+      "name": "timestamptz_value",
+      "native_type": "timestamp(6) with time zone",
+      "nullable": true,
+      "ordinal": 22,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1184:pg_catalog.timestamptz:f7ecb864e448a9465976518eee4b2ea6003303fac0f13ffb6bb9a38649ed8a67",
+      "unique_constraint_member": false,
+      "value_domain": "instant_years_minus4713_to294276_or_infinity"
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "calendar_interval",
+        "fractional_precision": 6
+      },
+      "name": "interval_value",
+      "native_type": "interval",
+      "nullable": true,
+      "ordinal": 23,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1186:pg_catalog.interval:9eb8ac442bbcbb9fdcc97dcd186bc88bc0b0a681197d59ae33ead13525aabd00",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "uuid"
+      },
+      "name": "uuid_value",
+      "native_type": "uuid",
+      "nullable": true,
+      "ordinal": 24,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2950:pg_catalog.uuid:6b7ab368b5a86c27e16a38f18ce7322cf6c3fbe4a1b10b9d3387d602e0760039",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "json",
+        "profile": {
+          "duplicate_keys": "preserve_last",
+          "normalized": false
+        }
+      },
+      "name": "json_value",
+      "native_type": "json",
+      "nullable": true,
+      "ordinal": 25,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:114:pg_catalog.json:c97d370e598572646f1e3d263cfa99346c19b4a1223a1b0ca003989553ae4317",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "json",
+        "profile": {
+          "duplicate_keys": "reject",
+          "normalized": true
+        }
+      },
+      "name": "jsonb_value",
+      "native_type": "jsonb",
+      "nullable": true,
+      "ordinal": 26,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3802:pg_catalog.jsonb:b27df31ec78c8aa42e8f3c220874863cb82bd9872a9c3a98dbacb2eb31c270b3",
+      "unique_constraint_member": false,
+      "value_domain": "json_decimal_numbers"
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.jsonpath",
+        "source_definition_digest": "sha256:d008d5872600a990ebaca2eca1949612f0fc55bf9e154bafa6683e1a6ae8e173"
+      },
+      "name": "jsonpath_value",
+      "native_type": "jsonpath",
+      "nullable": true,
+      "ordinal": 27,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4072:pg_catalog.jsonpath:d008d5872600a990ebaca2eca1949612f0fc55bf9e154bafa6683e1a6ae8e173",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "xml"
+      },
+      "name": "xml_value",
+      "native_type": "xml",
+      "nullable": true,
+      "ordinal": 28,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:142:pg_catalog.xml:1ce60d37b01f292eceb4792567bbbf8e24b3e32480a74622ceaea9c21e533fd3",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.point",
+        "source_definition_digest": "sha256:c3f57b6791b3bc0acb2039a8d3a5413fc3d0b51ad591f4b293eade32d395503e"
+      },
+      "name": "point_value",
+      "native_type": "point",
+      "nullable": true,
+      "ordinal": 29,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:600:pg_catalog.point:c3f57b6791b3bc0acb2039a8d3a5413fc3d0b51ad591f4b293eade32d395503e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.line",
+        "source_definition_digest": "sha256:51fb64fee63070a5a987298649da02f71525c8767529ba29f82aac119578be1d"
+      },
+      "name": "line_value",
+      "native_type": "line",
+      "nullable": true,
+      "ordinal": 30,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:628:pg_catalog.line:51fb64fee63070a5a987298649da02f71525c8767529ba29f82aac119578be1d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.lseg",
+        "source_definition_digest": "sha256:addb067a771b61e2f465bfe4b814d6daa31facceabca8c8fd2337c7c7975b761"
+      },
+      "name": "lseg_value",
+      "native_type": "lseg",
+      "nullable": true,
+      "ordinal": 31,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:601:pg_catalog.lseg:addb067a771b61e2f465bfe4b814d6daa31facceabca8c8fd2337c7c7975b761",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.box",
+        "source_definition_digest": "sha256:8264b323f816a807ec7e7eddd304e5e319fab5df2a6631c74903fd95ece181da"
+      },
+      "name": "box_value",
+      "native_type": "box",
+      "nullable": true,
+      "ordinal": 32,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:603:pg_catalog.box:8264b323f816a807ec7e7eddd304e5e319fab5df2a6631c74903fd95ece181da",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.path",
+        "source_definition_digest": "sha256:eb07b3549c0842a8c4ca94b17c8d47802f02c7847e7c624bb80bc5dbcc12c38b"
+      },
+      "name": "path_value",
+      "native_type": "path",
+      "nullable": true,
+      "ordinal": 33,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:602:pg_catalog.path:eb07b3549c0842a8c4ca94b17c8d47802f02c7847e7c624bb80bc5dbcc12c38b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.polygon",
+        "source_definition_digest": "sha256:618e59b8bc14e51bf0d6d1683bb1d44b04cc83aceff7d636f9558e11a50e1fd5"
+      },
+      "name": "polygon_value",
+      "native_type": "polygon",
+      "nullable": true,
+      "ordinal": 34,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:604:pg_catalog.polygon:618e59b8bc14e51bf0d6d1683bb1d44b04cc83aceff7d636f9558e11a50e1fd5",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.circle",
+        "source_definition_digest": "sha256:05ca2e8f1c6de6a825d12944360d066282fbab39c6a3ecab47195b19ea3317d8"
+      },
+      "name": "circle_value",
+      "native_type": "circle",
+      "nullable": true,
+      "ordinal": 35,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:718:pg_catalog.circle:05ca2e8f1c6de6a825d12944360d066282fbab39c6a3ecab47195b19ea3317d8",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "address_family": "ip",
+        "cidr": true,
+        "family": "network"
+      },
+      "name": "cidr_value",
+      "native_type": "cidr",
+      "nullable": true,
+      "ordinal": 36,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:650:pg_catalog.cidr:6cae414847d52835aac88ac869a70527f4cd1a78b23b46d1da5e061841b93a9e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "address_family": "ip",
+        "cidr": false,
+        "family": "network"
+      },
+      "name": "inet_value",
+      "native_type": "inet",
+      "nullable": true,
+      "ordinal": 37,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:869:pg_catalog.inet:6f988ff012c243f51d88ca9cdbe598299c990cfe58634a5207c04ab141e07a97",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "address_family": "macaddr",
+        "cidr": false,
+        "family": "network"
+      },
+      "name": "macaddr_value",
+      "native_type": "macaddr",
+      "nullable": true,
+      "ordinal": 38,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:829:pg_catalog.macaddr:f9a0a340da89afbf5f9a7551fe7310999432c7e1e83b7f77ff38471a4ce4e793",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "address_family": "macaddr8",
+        "cidr": false,
+        "family": "network"
+      },
+      "name": "macaddr8_value",
+      "native_type": "macaddr8",
+      "nullable": true,
+      "ordinal": 39,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:774:pg_catalog.macaddr8:120a744ccd7ee906370cd794f4c282176e3fedcc8b938b382d99f885f2c7b628",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.tsvector",
+        "source_definition_digest": "sha256:bdbbcbcee940d961e103fb7af15f0e04251c6d7c4b0912ac9dc916de6a6bb314"
+      },
+      "name": "tsvector_value",
+      "native_type": "tsvector",
+      "nullable": true,
+      "ordinal": 40,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3614:pg_catalog.tsvector:bdbbcbcee940d961e103fb7af15f0e04251c6d7c4b0912ac9dc916de6a6bb314",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.tsquery",
+        "source_definition_digest": "sha256:804597998715a9cf88e716b061612abaa817c52a8c355cefdd3b550b9d69f3cf"
+      },
+      "name": "tsquery_value",
+      "native_type": "tsquery",
+      "nullable": true,
+      "ordinal": 41,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3615:pg_catalog.tsquery:804597998715a9cf88e716b061612abaa817c52a8c355cefdd3b550b9d69f3cf",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "oid_value",
+      "native_type": "oid",
+      "nullable": true,
+      "ordinal": 42,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:26:pg_catalog.oid:2270c88356dc55fb6455be92580a1f832e5fb39ed3b75118ac8742e7e9cf75bf",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.refcursor",
+        "source_definition_digest": "sha256:a86d52a6235ca7c0eaaf1517212aef3b132e218df4c23d25815dc58c8881227e"
+      },
+      "name": "refcursor_value",
+      "native_type": "refcursor",
+      "nullable": true,
+      "ordinal": 43,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1790:pg_catalog.refcursor:a86d52a6235ca7c0eaaf1517212aef3b132e218df4c23d25815dc58c8881227e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.aclitem",
+        "source_definition_digest": "sha256:9f6a931f63fc1266bc6be61091c16ccce02fa0f91b7a875f19d1f4fb32ccc9fc"
+      },
+      "name": "aclitem_value",
+      "native_type": "aclitem",
+      "nullable": true,
+      "ordinal": 44,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1033:pg_catalog.aclitem:9f6a931f63fc1266bc6be61091c16ccce02fa0f91b7a875f19d1f4fb32ccc9fc",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.oidvector",
+        "source_definition_digest": "sha256:6e78d8a0cd15635535488c2494d9c9cc1b98ff6b10498e91409524ab2119c9d5"
+      },
+      "name": "oidvector_value",
+      "native_type": "oidvector",
+      "nullable": true,
+      "ordinal": 45,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:30:pg_catalog.oidvector:6e78d8a0cd15635535488c2494d9c9cc1b98ff6b10498e91409524ab2119c9d5",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.int2vector",
+        "source_definition_digest": "sha256:f26c38991a469e8abe2b3a1e8be0fdffba02a8dea21e2efb0de5f3eef8872186"
+      },
+      "name": "int2vector_value",
+      "native_type": "int2vector",
+      "nullable": true,
+      "ordinal": 46,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:22:pg_catalog.int2vector:f26c38991a469e8abe2b3a1e8be0fdffba02a8dea21e2efb0de5f3eef8872186",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.tid",
+        "source_definition_digest": "sha256:6b16da631ed2b22eeaa05f5fedb9042c45028d511a4c78725bd549168d442382"
+      },
+      "name": "tid_value",
+      "native_type": "tid",
+      "nullable": true,
+      "ordinal": 47,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:27:pg_catalog.tid:6b16da631ed2b22eeaa05f5fedb9042c45028d511a4c78725bd549168d442382",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "xid_value",
+      "native_type": "xid",
+      "nullable": true,
+      "ordinal": 48,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:28:pg_catalog.xid:1b3d8c0cb3657cf14b173e6cba55edc577b25574a6db6bca10f73064e8bfe53a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "xid8_value",
+      "native_type": "xid8",
+      "nullable": true,
+      "ordinal": 49,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:5069:pg_catalog.xid8:9a0481e9a9443c7967cbc94afa72792790837ec8b19249525f652fccad18f2f6",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "cid_value",
+      "native_type": "cid",
+      "nullable": true,
+      "ordinal": 50,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:29:pg_catalog.cid:13136f56ea3204acd7995e438da57c7e845940266ef28211068717dd0257939c",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.pg_lsn",
+        "source_definition_digest": "sha256:d3e4f8920dc184def54713616b889272e3d14dae9561b992bb69db37111aba38"
+      },
+      "name": "lsn_value",
+      "native_type": "pg_lsn",
+      "nullable": true,
+      "ordinal": 51,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3220:pg_catalog.pg_lsn:d3e4f8920dc184def54713616b889272e3d14dae9561b992bb69db37111aba38",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.pg_snapshot",
+        "source_definition_digest": "sha256:b26d763b5ca099e20a301e75835a79971bd896616e8258548f277728db08dc5a"
+      },
+      "name": "snapshot_value",
+      "native_type": "pg_snapshot",
+      "nullable": true,
+      "ordinal": 52,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:5038:pg_catalog.pg_snapshot:b26d763b5ca099e20a301e75835a79971bd896616e8258548f277728db08dc5a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.txid_snapshot",
+        "source_definition_digest": "sha256:908871767a85367829a3245fe3b22f5249439337b9baf0a976903c20d83570d6"
+      },
+      "name": "txid_snapshot_value",
+      "native_type": "txid_snapshot",
+      "nullable": true,
+      "ordinal": 53,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2970:pg_catalog.txid_snapshot:908871767a85367829a3245fe3b22f5249439337b9baf0a976903c20d83570d6",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regproc",
+        "source_definition_digest": "sha256:8c459b18bdea6d762bc36083c2e78b7c07798725b74cabad9579de0e910d39a3"
+      },
+      "name": "regproc_value",
+      "native_type": "regproc",
+      "nullable": true,
+      "ordinal": 54,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:24:pg_catalog.regproc:8c459b18bdea6d762bc36083c2e78b7c07798725b74cabad9579de0e910d39a3",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regprocedure",
+        "source_definition_digest": "sha256:195f7739f91b1ff17637aa37117657d0f7a2310abc97cc2934053337f5576ef5"
+      },
+      "name": "regprocedure_value",
+      "native_type": "regprocedure",
+      "nullable": true,
+      "ordinal": 55,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2202:pg_catalog.regprocedure:195f7739f91b1ff17637aa37117657d0f7a2310abc97cc2934053337f5576ef5",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regoper",
+        "source_definition_digest": "sha256:378d814ac2375c001d183f58deb2617247433d0f46d70387f2121b36fdc250ed"
+      },
+      "name": "regoper_value",
+      "native_type": "regoper",
+      "nullable": true,
+      "ordinal": 56,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2203:pg_catalog.regoper:378d814ac2375c001d183f58deb2617247433d0f46d70387f2121b36fdc250ed",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regoperator",
+        "source_definition_digest": "sha256:679bd381671d118fc555961dff66fdc9c9e2181f6116346b62f5eaf2d28b6307"
+      },
+      "name": "regoperator_value",
+      "native_type": "regoperator",
+      "nullable": true,
+      "ordinal": 57,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2204:pg_catalog.regoperator:679bd381671d118fc555961dff66fdc9c9e2181f6116346b62f5eaf2d28b6307",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regclass",
+        "source_definition_digest": "sha256:bda4563d083c6f199319c0e05459e9c4bdc0e35423079265750e419ffdeb9ecc"
+      },
+      "name": "regclass_value",
+      "native_type": "regclass",
+      "nullable": true,
+      "ordinal": 58,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2205:pg_catalog.regclass:bda4563d083c6f199319c0e05459e9c4bdc0e35423079265750e419ffdeb9ecc",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regtype",
+        "source_definition_digest": "sha256:7ff9d2460eac7092f1ff42773cba3cafdac7637d3668b66c8c20f5ae059b490f"
+      },
+      "name": "regtype_value",
+      "native_type": "regtype",
+      "nullable": true,
+      "ordinal": 59,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2206:pg_catalog.regtype:7ff9d2460eac7092f1ff42773cba3cafdac7637d3668b66c8c20f5ae059b490f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regconfig",
+        "source_definition_digest": "sha256:e98b5abf524682889b6d0c04237e35f6b679b54770e6768b6753b016210fab42"
+      },
+      "name": "regconfig_value",
+      "native_type": "regconfig",
+      "nullable": true,
+      "ordinal": 60,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3734:pg_catalog.regconfig:e98b5abf524682889b6d0c04237e35f6b679b54770e6768b6753b016210fab42",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regdictionary",
+        "source_definition_digest": "sha256:c3518483bb748f62b4e34ae9bb9b4dc7d9bcdb1257bdea085495b3391af0e257"
+      },
+      "name": "regdictionary_value",
+      "native_type": "regdictionary",
+      "nullable": true,
+      "ordinal": 61,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3769:pg_catalog.regdictionary:c3518483bb748f62b4e34ae9bb9b4dc7d9bcdb1257bdea085495b3391af0e257",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regnamespace",
+        "source_definition_digest": "sha256:9f55b7c5bc5409315d3a607ee3b2b48e3e43ec26fc0fcff1e4e84f25404b4b60"
+      },
+      "name": "regnamespace_value",
+      "native_type": "regnamespace",
+      "nullable": true,
+      "ordinal": 62,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4089:pg_catalog.regnamespace:9f55b7c5bc5409315d3a607ee3b2b48e3e43ec26fc0fcff1e4e84f25404b4b60",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regrole",
+        "source_definition_digest": "sha256:de8263f65ed38032af87e67ad19895f95db993a31accdb91ef9512763832eb7e"
+      },
+      "name": "regrole_value",
+      "native_type": "regrole",
+      "nullable": true,
+      "ordinal": 63,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4096:pg_catalog.regrole:de8263f65ed38032af87e67ad19895f95db993a31accdb91ef9512763832eb7e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog.regcollation",
+        "source_definition_digest": "sha256:3a8fb5cb300279fba0f2ca129a7f9bcd1aa910472bd00f9a00f5dac86bceebb8"
+      },
+      "name": "regcollation_value",
+      "native_type": "regcollation",
+      "nullable": true,
+      "ordinal": 64,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4191:pg_catalog.regcollation:3a8fb5cb300279fba0f2ca129a7f9bcd1aa910472bd00f9a00f5dac86bceebb8",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "range"
+      },
+      "name": "int4range_value",
+      "native_type": "int4range",
+      "nullable": true,
+      "ordinal": 65,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3904:pg_catalog.int4range:6ffa71ca20926d572574a5d1a7acf9bfc92078f7c0e8b099607c65c864b52254",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 64,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "range"
+      },
+      "name": "int8range_value",
+      "native_type": "int8range",
+      "nullable": true,
+      "ordinal": 66,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3926:pg_catalog.int8range:ca46ea6675e29bab73558c7df0d82de29961376db5fd7d799d6479b41096250a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "decimal_unbounded"
+        },
+        "family": "range"
+      },
+      "name": "numrange_value",
+      "native_type": "numrange",
+      "nullable": true,
+      "ordinal": 67,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3906:pg_catalog.numrange:ee52799f425339a1f09267aa80d8962ee95bb2b5dfc301c27564a692b9c2a6bb",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "local_datetime",
+          "fractional_precision": 6
+        },
+        "family": "range"
+      },
+      "name": "tsrange_value",
+      "native_type": "tsrange",
+      "nullable": true,
+      "ordinal": 68,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3908:pg_catalog.tsrange:54dae2159955d8d36d62b2494e1e20cadc4b2e22f26e3730394d42b55b1def8f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "instant",
+          "fractional_precision": 6
+        },
+        "family": "range"
+      },
+      "name": "tstzrange_value",
+      "native_type": "tstzrange",
+      "nullable": true,
+      "ordinal": 69,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3910:pg_catalog.tstzrange:e76ff22902eea52a6a743283c4f13c78b2326ed314ec4cd9947ba4342c82a3ac",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "date"
+        },
+        "family": "range"
+      },
+      "name": "daterange_value",
+      "native_type": "daterange",
+      "nullable": true,
+      "ordinal": 70,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3912:pg_catalog.daterange:4e4ac1a3f85b65b25196f21689cb8d5fbdb5628c8380f92ce13a276da0a21bcf",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "multi_range"
+      },
+      "name": "int4multirange_value",
+      "native_type": "int4multirange",
+      "nullable": true,
+      "ordinal": 71,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4451:pg_catalog.int4multirange:a95b546d920014d45f3f7501edc6d5a425ea3b432b4523ed00205931e89aef2f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 64,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "multi_range"
+      },
+      "name": "int8multirange_value",
+      "native_type": "int8multirange",
+      "nullable": true,
+      "ordinal": 72,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4536:pg_catalog.int8multirange:9364677fd071dccfe5021d7b906821a58a06ed08b7d1b1595781982d7d2f2c64",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "decimal_unbounded"
+        },
+        "family": "multi_range"
+      },
+      "name": "nummultirange_value",
+      "native_type": "nummultirange",
+      "nullable": true,
+      "ordinal": 73,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4532:pg_catalog.nummultirange:60f1b2678440b0e785bbf7ce316b173f872ee2c55651886aa40e0d3be72498d8",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "local_datetime",
+          "fractional_precision": 6
+        },
+        "family": "multi_range"
+      },
+      "name": "tsmultirange_value",
+      "native_type": "tsmultirange",
+      "nullable": true,
+      "ordinal": 74,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4533:pg_catalog.tsmultirange:13c219c348294dc5d4f54100ab3110eb50da49b41a57814ee2e1c80dde9c9fe3",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "instant",
+          "fractional_precision": 6
+        },
+        "family": "multi_range"
+      },
+      "name": "tstzmultirange_value",
+      "native_type": "tstzmultirange",
+      "nullable": true,
+      "ordinal": 75,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4534:pg_catalog.tstzmultirange:90f7510a7625ab3401b5bd32ae04674641fb9df995db3bbc2169fcbc226a82ec",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "date"
+        },
+        "family": "multi_range"
+      },
+      "name": "datemultirange_value",
+      "native_type": "datemultirange",
+      "nullable": true,
+      "ordinal": 76,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4535:pg_catalog.datemultirange:fbbbb71db0412ff5a5d6d8ee3e4b09bbf9d8fb9fd296b8c577cc2f26809c8b86",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "xml"
+        },
+        "family": "array"
+      },
+      "name": "array_000",
+      "native_type": "xml[]",
+      "nullable": true,
+      "ordinal": 77,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:143:pg_catalog._xml:f65f3d09a9bdaeb51cc289d9b20645058a7c80fe3145be566e6c99ea20a75b9a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "json",
+          "profile": {
+            "duplicate_keys": "preserve_last",
+            "normalized": false
+          }
+        },
+        "family": "array"
+      },
+      "name": "array_001",
+      "native_type": "json[]",
+      "nullable": true,
+      "ordinal": 78,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:199:pg_catalog._json:aa71d7f7cccf8e8b7120079d6cc67cfea5e70c5592b31e23a85e882c952aad29",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 64,
+          "family": "integer",
+          "signed": false
+        },
+        "family": "array"
+      },
+      "name": "array_002",
+      "native_type": "xid8[]",
+      "nullable": true,
+      "ordinal": 79,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:271:pg_catalog._xid8:9b89de0a4295403b1890e52f4ea3d57d89a21fb2f4160d10c05e22e53c446067",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._line",
+        "source_definition_digest": "sha256:83f0efb9172f5c628eb9c1a634f3864193c9d833f191d2597e1dfc1f6d157b9b"
+      },
+      "name": "array_003",
+      "native_type": "line[]",
+      "nullable": true,
+      "ordinal": 80,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:629:pg_catalog._line:83f0efb9172f5c628eb9c1a634f3864193c9d833f191d2597e1dfc1f6d157b9b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "address_family": "ip",
+          "cidr": true,
+          "family": "network"
+        },
+        "family": "array"
+      },
+      "name": "array_004",
+      "native_type": "cidr[]",
+      "nullable": true,
+      "ordinal": 81,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:651:pg_catalog._cidr:41db67f3813c13201459f7329550549e7331785f87d779e6fe99ecca02a761ac",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._circle",
+        "source_definition_digest": "sha256:632e52d1e4992ec5369b04491c734d5ca742794623163d80b3c6db396ebee15a"
+      },
+      "name": "array_005",
+      "native_type": "circle[]",
+      "nullable": true,
+      "ordinal": 82,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:719:pg_catalog._circle:632e52d1e4992ec5369b04491c734d5ca742794623163d80b3c6db396ebee15a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "address_family": "macaddr8",
+          "cidr": false,
+          "family": "network"
+        },
+        "family": "array"
+      },
+      "name": "array_006",
+      "native_type": "macaddr8[]",
+      "nullable": true,
+      "ordinal": 83,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:775:pg_catalog._macaddr8:f80f2ac932d8ceecf5032f40c676c8d3f945f96fd8a2c8278d3ef4010ec6ab3b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._money",
+        "source_definition_digest": "sha256:bc4f6559790fb4be6011226cbcc9dc78225cc2b435360e5d1b7e5a8fafd4a3db"
+      },
+      "name": "array_007",
+      "native_type": "money[]",
+      "nullable": true,
+      "ordinal": 84,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:791:pg_catalog._money:bc4f6559790fb4be6011226cbcc9dc78225cc2b435360e5d1b7e5a8fafd4a3db",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "boolean"
+        },
+        "family": "array"
+      },
+      "name": "array_008",
+      "native_type": "boolean[]",
+      "nullable": true,
+      "ordinal": 85,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1000:pg_catalog._bool:cca6b847b95b31ddfa4f893339740faaa0d359537a0aa9ae48b493cb4090217d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "binary"
+        },
+        "family": "array"
+      },
+      "name": "array_009",
+      "native_type": "bytea[]",
+      "nullable": true,
+      "ordinal": 86,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1001:pg_catalog._bytea:60bb9666d106a8c3b1ffb2e8a7c6a40841a2f034ec1392e7c8a9a4842c31dd1d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "charset": "UTF8",
+          "family": "text",
+          "length_unit": "characters"
+        },
+        "family": "array"
+      },
+      "name": "array_010",
+      "native_type": "\"char\"[]",
+      "nullable": true,
+      "ordinal": 87,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1002:pg_catalog._char:768db6370392b17e88def9de73c2eeacd6f49dcb6418a1568674a4a8ab724377",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "charset": "UTF8",
+          "family": "text",
+          "length_unit": "characters"
+        },
+        "family": "array"
+      },
+      "name": "array_011",
+      "native_type": "name[]",
+      "nullable": true,
+      "ordinal": 88,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1003:pg_catalog._name:1c7f2025bc165f6dc1afc6f46f4daf4e6a3f9cdc79c611c02debda682d386834",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 16,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "array"
+      },
+      "name": "array_012",
+      "native_type": "smallint[]",
+      "nullable": true,
+      "ordinal": 89,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1005:pg_catalog._int2:49e751d4a88b302f7ec9db8bc9f352818b5f2c310e0dc5c76c0354e4e4e3a22c",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._int2vector",
+        "source_definition_digest": "sha256:5f9d8017202d74fa8388071dd0b4c1213d5a7bed2814039e422b2c6501fcc146"
+      },
+      "name": "array_013",
+      "native_type": "int2vector[]",
+      "nullable": true,
+      "ordinal": 90,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1006:pg_catalog._int2vector:5f9d8017202d74fa8388071dd0b4c1213d5a7bed2814039e422b2c6501fcc146",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "array"
+      },
+      "name": "array_014",
+      "native_type": "integer[]",
+      "nullable": true,
+      "ordinal": 91,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1007:pg_catalog._int4:2840c0782925d4a94d1e477a2b33592b607b428dbdb6e690d0421cf698aece1d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regproc",
+        "source_definition_digest": "sha256:e04d0640b1b1d581617d21d64b1d37dbafafd196400f573f0058cfb31ee6b7cd"
+      },
+      "name": "array_015",
+      "native_type": "regproc[]",
+      "nullable": true,
+      "ordinal": 92,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1008:pg_catalog._regproc:e04d0640b1b1d581617d21d64b1d37dbafafd196400f573f0058cfb31ee6b7cd",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "charset": "UTF8",
+          "family": "text",
+          "length_unit": "characters"
+        },
+        "family": "array"
+      },
+      "name": "array_016",
+      "native_type": "text[]",
+      "nullable": true,
+      "ordinal": 93,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1009:pg_catalog._text:a43a128eefbfc1502be6e825c53b7f41429ae57e90962941a5508a1d4b90078b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._tid",
+        "source_definition_digest": "sha256:bcff872c9be72743b94fb89903f275332b16b71a725620fe974654d2411f7d4e"
+      },
+      "name": "array_017",
+      "native_type": "tid[]",
+      "nullable": true,
+      "ordinal": 94,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1010:pg_catalog._tid:bcff872c9be72743b94fb89903f275332b16b71a725620fe974654d2411f7d4e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "integer",
+          "signed": false
+        },
+        "family": "array"
+      },
+      "name": "array_018",
+      "native_type": "xid[]",
+      "nullable": true,
+      "ordinal": 95,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1011:pg_catalog._xid:d6746ce01270340330faaa14fe3acaf7403d14badc7af77c91695dfc32d6229e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "integer",
+          "signed": false
+        },
+        "family": "array"
+      },
+      "name": "array_019",
+      "native_type": "cid[]",
+      "nullable": true,
+      "ordinal": 96,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1012:pg_catalog._cid:e18c0ef909f80c960030271106da42678f3826afb8059ab4d3d9fe2f6b9a3147",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._oidvector",
+        "source_definition_digest": "sha256:133dc3a1fd23238d54fc13cf39c3af5a09807e24deb8e7e52d5f37f3f9581bcf"
+      },
+      "name": "array_020",
+      "native_type": "oidvector[]",
+      "nullable": true,
+      "ordinal": 97,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1013:pg_catalog._oidvector:133dc3a1fd23238d54fc13cf39c3af5a09807e24deb8e7e52d5f37f3f9581bcf",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._bpchar",
+        "source_definition_digest": "sha256:7a0edd9f61e7868a9fed3112832f582804c7e62399505ba6a1f80c564c1494ef"
+      },
+      "name": "array_021",
+      "native_type": "bpchar[]",
+      "nullable": true,
+      "ordinal": 98,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1014:pg_catalog._bpchar:7a0edd9f61e7868a9fed3112832f582804c7e62399505ba6a1f80c564c1494ef",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "charset": "UTF8",
+          "family": "text",
+          "length_unit": "characters"
+        },
+        "family": "array"
+      },
+      "name": "array_022",
+      "native_type": "character varying[]",
+      "nullable": true,
+      "ordinal": 99,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1015:pg_catalog._varchar:602450aed0d4fbc6dafa729b136cc213b6fd1a9ee77fde85166574f0f3904b9d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 64,
+          "family": "integer",
+          "signed": true
+        },
+        "family": "array"
+      },
+      "name": "array_023",
+      "native_type": "bigint[]",
+      "nullable": true,
+      "ordinal": 100,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1016:pg_catalog._int8:a554cbb0635f85710abca81ad94d5e7a6242640a200895c3412ab056ee8f1e55",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._point",
+        "source_definition_digest": "sha256:61f9ba41e4d2bb95bd3ee2409f3df2e11e948ea7d75a03155bf6254c66827205"
+      },
+      "name": "array_024",
+      "native_type": "point[]",
+      "nullable": true,
+      "ordinal": 101,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1017:pg_catalog._point:61f9ba41e4d2bb95bd3ee2409f3df2e11e948ea7d75a03155bf6254c66827205",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._lseg",
+        "source_definition_digest": "sha256:b1b0b4c3954a4d8d6ed64a8062b2070632f66be3cb15062c66c8914340b16edb"
+      },
+      "name": "array_025",
+      "native_type": "lseg[]",
+      "nullable": true,
+      "ordinal": 102,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1018:pg_catalog._lseg:b1b0b4c3954a4d8d6ed64a8062b2070632f66be3cb15062c66c8914340b16edb",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._path",
+        "source_definition_digest": "sha256:466eeb45637279142b2caacd5f5e07f063e2f7aeb64e6c1b3d9cd15900c07e49"
+      },
+      "name": "array_026",
+      "native_type": "path[]",
+      "nullable": true,
+      "ordinal": 103,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1019:pg_catalog._path:466eeb45637279142b2caacd5f5e07f063e2f7aeb64e6c1b3d9cd15900c07e49",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._box",
+        "source_definition_digest": "sha256:d4045157311cfc37782adfb650e26b6cc3db5d170b8b62a4c14f76cd5c478052"
+      },
+      "name": "array_027",
+      "native_type": "box[]",
+      "nullable": true,
+      "ordinal": 104,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1020:pg_catalog._box:d4045157311cfc37782adfb650e26b6cc3db5d170b8b62a4c14f76cd5c478052",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "float"
+        },
+        "family": "array"
+      },
+      "name": "array_028",
+      "native_type": "real[]",
+      "nullable": true,
+      "ordinal": 105,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1021:pg_catalog._float4:d5b8547539ae0232410f3a1571784c60d20ac826f0114bc7567f0213e5bd6d9f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 64,
+          "family": "float"
+        },
+        "family": "array"
+      },
+      "name": "array_029",
+      "native_type": "double precision[]",
+      "nullable": true,
+      "ordinal": 106,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1022:pg_catalog._float8:8a09b666ad573dfd9b422e19c048af3c15b86692c5b61f6b8a63af5ffd67d287",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._polygon",
+        "source_definition_digest": "sha256:073ede5f06dc514083bfe7e7da100668b80331e241c4bb08caccf2b93c8e5d3c"
+      },
+      "name": "array_030",
+      "native_type": "polygon[]",
+      "nullable": true,
+      "ordinal": 107,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1027:pg_catalog._polygon:073ede5f06dc514083bfe7e7da100668b80331e241c4bb08caccf2b93c8e5d3c",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "bits": 32,
+          "family": "integer",
+          "signed": false
+        },
+        "family": "array"
+      },
+      "name": "array_031",
+      "native_type": "oid[]",
+      "nullable": true,
+      "ordinal": 108,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1028:pg_catalog._oid:0d6591b44a2b4e7cfc58c83f77627294e92be59b0b9c461c23a98bb6d89d6b6e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._aclitem",
+        "source_definition_digest": "sha256:cbdadca3741bcea04d1c634563c8333b62f72c9fa3678d03fc0aa727c99db6f5"
+      },
+      "name": "array_032",
+      "native_type": "aclitem[]",
+      "nullable": true,
+      "ordinal": 109,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1034:pg_catalog._aclitem:cbdadca3741bcea04d1c634563c8333b62f72c9fa3678d03fc0aa727c99db6f5",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "address_family": "macaddr",
+          "cidr": false,
+          "family": "network"
+        },
+        "family": "array"
+      },
+      "name": "array_033",
+      "native_type": "macaddr[]",
+      "nullable": true,
+      "ordinal": 110,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1040:pg_catalog._macaddr:50806faca257fc668c7e0465d47acdb5b9bca4e607087f7246cee6bf6f6dc70f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "address_family": "ip",
+          "cidr": false,
+          "family": "network"
+        },
+        "family": "array"
+      },
+      "name": "array_034",
+      "native_type": "inet[]",
+      "nullable": true,
+      "ordinal": 111,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1041:pg_catalog._inet:b21213c6aac6c2ff0937cdcf83163387a8b10682bf6ebb97512b096b00f20491",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "local_datetime",
+          "fractional_precision": 6
+        },
+        "family": "array"
+      },
+      "name": "array_035",
+      "native_type": "timestamp without time zone[]",
+      "nullable": true,
+      "ordinal": 112,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1115:pg_catalog._timestamp:7158a7cc3a2354db705dc290aba588ea3a5403f06d8eaa95376d22bc20797ae9",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "date"
+        },
+        "family": "array"
+      },
+      "name": "array_036",
+      "native_type": "date[]",
+      "nullable": true,
+      "ordinal": 113,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1182:pg_catalog._date:eb06955340a225789073460b404b5af285c37eca42be929388bc34207a8ffa11",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "local_time",
+          "fractional_precision": 6
+        },
+        "family": "array"
+      },
+      "name": "array_037",
+      "native_type": "time without time zone[]",
+      "nullable": true,
+      "ordinal": 114,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1183:pg_catalog._time:f4280329372f0960bef6c4c57ec06831970962de507f2b26d27fd33dbdbec9c8",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "instant",
+          "fractional_precision": 6
+        },
+        "family": "array"
+      },
+      "name": "array_038",
+      "native_type": "timestamp with time zone[]",
+      "nullable": true,
+      "ordinal": 115,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1185:pg_catalog._timestamptz:bf7ebbf619e62503978fa5cf1117fc45089eaa9b05823a6fd65a7a4b5965664d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "calendar_interval",
+          "fractional_precision": 6
+        },
+        "family": "array"
+      },
+      "name": "array_039",
+      "native_type": "interval[]",
+      "nullable": true,
+      "ordinal": 116,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1187:pg_catalog._interval:5fe48606d871dc37ee8248d9e8791d2a86a199b73eed158039ea4d9c78212bad",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "decimal_unbounded"
+        },
+        "family": "array"
+      },
+      "name": "array_040",
+      "native_type": "numeric[]",
+      "nullable": true,
+      "ordinal": 117,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1231:pg_catalog._numeric:4feb3c7fe706d45344c853281d79faf99a97fa8533c4ee55552488d78cabbd7c",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "offset_time",
+          "fractional_precision": 6
+        },
+        "family": "array"
+      },
+      "name": "array_041",
+      "native_type": "time with time zone[]",
+      "nullable": true,
+      "ordinal": 118,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1270:pg_catalog._timetz:91ba92d04cffce0030830ef22841d1e67e3d7092e407ea0a69124a52979b6764",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "bit_string",
+          "length": 1
+        },
+        "family": "array"
+      },
+      "name": "array_042",
+      "native_type": "\"bit\"[]",
+      "nullable": true,
+      "ordinal": 119,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1561:pg_catalog._bit:45e282bcd34dac4054aefdd4b4fd1e172cc96afb232ef95c8cdb35f8f02219f0",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._varbit",
+        "source_definition_digest": "sha256:a7b2d05e28e43845c29d8b0709b298fd1a62c9c674a4928c943dfeb4084dde50"
+      },
+      "name": "array_043",
+      "native_type": "bit varying[]",
+      "nullable": true,
+      "ordinal": 120,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:1563:pg_catalog._varbit:a7b2d05e28e43845c29d8b0709b298fd1a62c9c674a4928c943dfeb4084dde50",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._refcursor",
+        "source_definition_digest": "sha256:7eb5aa0f14becfcd3908df8627821e61c2c75947714886230eb95db2906cf2fc"
+      },
+      "name": "array_044",
+      "native_type": "refcursor[]",
+      "nullable": true,
+      "ordinal": 121,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2201:pg_catalog._refcursor:7eb5aa0f14becfcd3908df8627821e61c2c75947714886230eb95db2906cf2fc",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regprocedure",
+        "source_definition_digest": "sha256:3e9e63aa59c4b7a41a365e9a66c4391558719c8c720f1a1d3013016b811bacd7"
+      },
+      "name": "array_045",
+      "native_type": "regprocedure[]",
+      "nullable": true,
+      "ordinal": 122,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2207:pg_catalog._regprocedure:3e9e63aa59c4b7a41a365e9a66c4391558719c8c720f1a1d3013016b811bacd7",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regoper",
+        "source_definition_digest": "sha256:b0ec0c22062e0cf0591ea04e53ab13f1f97d65818b0d7caab19ff636aef5101e"
+      },
+      "name": "array_046",
+      "native_type": "regoper[]",
+      "nullable": true,
+      "ordinal": 123,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2208:pg_catalog._regoper:b0ec0c22062e0cf0591ea04e53ab13f1f97d65818b0d7caab19ff636aef5101e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regoperator",
+        "source_definition_digest": "sha256:ef69ac360e5af70fba6aaf793881a9689afccdb610effe81de40074f4395e4f8"
+      },
+      "name": "array_047",
+      "native_type": "regoperator[]",
+      "nullable": true,
+      "ordinal": 124,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2209:pg_catalog._regoperator:ef69ac360e5af70fba6aaf793881a9689afccdb610effe81de40074f4395e4f8",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regclass",
+        "source_definition_digest": "sha256:9a6518b6246e9311bbab71b1a84cf1e3ec8858b3dbaf277371bfb182164fe531"
+      },
+      "name": "array_048",
+      "native_type": "regclass[]",
+      "nullable": true,
+      "ordinal": 125,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2210:pg_catalog._regclass:9a6518b6246e9311bbab71b1a84cf1e3ec8858b3dbaf277371bfb182164fe531",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regtype",
+        "source_definition_digest": "sha256:cdb5b6d18cc646a68159dbced2e5dd0064b371f2ea49cd134e652f6991c781b0"
+      },
+      "name": "array_049",
+      "native_type": "regtype[]",
+      "nullable": true,
+      "ordinal": 126,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2211:pg_catalog._regtype:cdb5b6d18cc646a68159dbced2e5dd0064b371f2ea49cd134e652f6991c781b0",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._txid_snapshot",
+        "source_definition_digest": "sha256:7d5e24754b940393803ded3bcb80a6292fe2387c537e830f27d0237d6df51bb8"
+      },
+      "name": "array_050",
+      "native_type": "txid_snapshot[]",
+      "nullable": true,
+      "ordinal": 127,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2949:pg_catalog._txid_snapshot:7d5e24754b940393803ded3bcb80a6292fe2387c537e830f27d0237d6df51bb8",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "uuid"
+        },
+        "family": "array"
+      },
+      "name": "array_051",
+      "native_type": "uuid[]",
+      "nullable": true,
+      "ordinal": 128,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:2951:pg_catalog._uuid:95b57fde62db98834b36291c6f0aa3e654029bf0ee4d7235876be725c9617f7a",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._pg_lsn",
+        "source_definition_digest": "sha256:117863e48580df63b81e4c8a8c01567cf75392fc936016f44c0d227c15a37b6e"
+      },
+      "name": "array_052",
+      "native_type": "pg_lsn[]",
+      "nullable": true,
+      "ordinal": 129,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3221:pg_catalog._pg_lsn:117863e48580df63b81e4c8a8c01567cf75392fc936016f44c0d227c15a37b6e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._tsvector",
+        "source_definition_digest": "sha256:2e8b2c05d78152b6e5bdbde97ee427ec0a3d7372daa0e5a29c3a6887691d249f"
+      },
+      "name": "array_053",
+      "native_type": "tsvector[]",
+      "nullable": true,
+      "ordinal": 130,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3643:pg_catalog._tsvector:2e8b2c05d78152b6e5bdbde97ee427ec0a3d7372daa0e5a29c3a6887691d249f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._gtsvector",
+        "source_definition_digest": "sha256:d0888601994a26bef48c8b83935eb3a1a9f29c11093b800094b8cb3266b3c362"
+      },
+      "name": "array_054",
+      "native_type": "gtsvector[]",
+      "nullable": true,
+      "ordinal": 131,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3644:pg_catalog._gtsvector:d0888601994a26bef48c8b83935eb3a1a9f29c11093b800094b8cb3266b3c362",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._tsquery",
+        "source_definition_digest": "sha256:061c0f743f3ffa45b95278c1cdd7c34b69db4f17053475bbd54b2f6abd457a6e"
+      },
+      "name": "array_055",
+      "native_type": "tsquery[]",
+      "nullable": true,
+      "ordinal": 132,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3645:pg_catalog._tsquery:061c0f743f3ffa45b95278c1cdd7c34b69db4f17053475bbd54b2f6abd457a6e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regconfig",
+        "source_definition_digest": "sha256:ec4bc3b8547f380093cb50a9045ccd5f31d3a7f208a80ffb68bc2fdbcd8a93dc"
+      },
+      "name": "array_056",
+      "native_type": "regconfig[]",
+      "nullable": true,
+      "ordinal": 133,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3735:pg_catalog._regconfig:ec4bc3b8547f380093cb50a9045ccd5f31d3a7f208a80ffb68bc2fdbcd8a93dc",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regdictionary",
+        "source_definition_digest": "sha256:5327945ef4b859453bfa25c19a07f98cf48881aa2f5ec7b441ee51562c389229"
+      },
+      "name": "array_057",
+      "native_type": "regdictionary[]",
+      "nullable": true,
+      "ordinal": 134,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3770:pg_catalog._regdictionary:5327945ef4b859453bfa25c19a07f98cf48881aa2f5ec7b441ee51562c389229",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "family": "json",
+          "profile": {
+            "duplicate_keys": "reject",
+            "normalized": true
+          }
+        },
+        "family": "array"
+      },
+      "name": "array_058",
+      "native_type": "jsonb[]",
+      "nullable": true,
+      "ordinal": 135,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3807:pg_catalog._jsonb:f49484eb530736b9e522b2024b8e0b45029cb5173c5c69678bc876016c80371f",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "bits": 32,
+            "family": "integer",
+            "signed": true
+          },
+          "family": "range"
+        },
+        "family": "array"
+      },
+      "name": "array_059",
+      "native_type": "int4range[]",
+      "nullable": true,
+      "ordinal": 136,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3905:pg_catalog._int4range:1c0e4df6daa8468577d2864d04d09125d947f877b4b3eb5f4bac2b9b1f83c62c",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "decimal_unbounded"
+          },
+          "family": "range"
+        },
+        "family": "array"
+      },
+      "name": "array_060",
+      "native_type": "numrange[]",
+      "nullable": true,
+      "ordinal": 137,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3907:pg_catalog._numrange:829d28e154422e6a57a0ee690a43b4b33581533a48aeaa1b9a10cd1c6ba35066",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "local_datetime",
+            "fractional_precision": 6
+          },
+          "family": "range"
+        },
+        "family": "array"
+      },
+      "name": "array_061",
+      "native_type": "tsrange[]",
+      "nullable": true,
+      "ordinal": 138,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3909:pg_catalog._tsrange:e036380c270761055f760d3bd3e8f9b3559edebf59b5fcb253fb9f279e535787",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "instant",
+            "fractional_precision": 6
+          },
+          "family": "range"
+        },
+        "family": "array"
+      },
+      "name": "array_062",
+      "native_type": "tstzrange[]",
+      "nullable": true,
+      "ordinal": 139,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3911:pg_catalog._tstzrange:233b3248d5def475a6eb475a84bb4d072cfe0b4158d2fc3524da3c2cbfd7a3ba",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "date"
+          },
+          "family": "range"
+        },
+        "family": "array"
+      },
+      "name": "array_063",
+      "native_type": "daterange[]",
+      "nullable": true,
+      "ordinal": 140,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3913:pg_catalog._daterange:daff6125e2bbd06e560667f6b1373cf5e395cb83a1fba3b41a0fd8643ae94422",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "bits": 64,
+            "family": "integer",
+            "signed": true
+          },
+          "family": "range"
+        },
+        "family": "array"
+      },
+      "name": "array_064",
+      "native_type": "int8range[]",
+      "nullable": true,
+      "ordinal": 141,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:3927:pg_catalog._int8range:e60bcadf006696f73ef89f4920c9a9f87c325e67c41441953159797ac421e843",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._jsonpath",
+        "source_definition_digest": "sha256:065e33993e5e65637aab21f59e49c869607756caba190a6fdd5aa8eb2783bc8e"
+      },
+      "name": "array_065",
+      "native_type": "jsonpath[]",
+      "nullable": true,
+      "ordinal": 142,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4073:pg_catalog._jsonpath:065e33993e5e65637aab21f59e49c869607756caba190a6fdd5aa8eb2783bc8e",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regnamespace",
+        "source_definition_digest": "sha256:56e397c5f067d55baee0ca14b7c4f87de8fe2c033ff7f2dad9f2aba7125ad49b"
+      },
+      "name": "array_066",
+      "native_type": "regnamespace[]",
+      "nullable": true,
+      "ordinal": 143,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4090:pg_catalog._regnamespace:56e397c5f067d55baee0ca14b7c4f87de8fe2c033ff7f2dad9f2aba7125ad49b",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regrole",
+        "source_definition_digest": "sha256:d6b3eb3d74c52ff5648a2a257ff1b2e8ac3f39f806a772a97b2772abfcebd751"
+      },
+      "name": "array_067",
+      "native_type": "regrole[]",
+      "nullable": true,
+      "ordinal": 144,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4097:pg_catalog._regrole:d6b3eb3d74c52ff5648a2a257ff1b2e8ac3f39f806a772a97b2772abfcebd751",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._regcollation",
+        "source_definition_digest": "sha256:781bbd22ba5e9b25f9d9270cbd5a0c6cfe9a94d4be1fe8ceda71661e8454a388"
+      },
+      "name": "array_068",
+      "native_type": "regcollation[]",
+      "nullable": true,
+      "ordinal": 145,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:4192:pg_catalog._regcollation:781bbd22ba5e9b25f9d9270cbd5a0c6cfe9a94d4be1fe8ceda71661e8454a388",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "codec_identity": "postgresql.pgoutput.text-envelope.v1",
+        "encoding": "UTF-8",
+        "family": "raw",
+        "native_type": "pg_catalog._pg_snapshot",
+        "source_definition_digest": "sha256:914e1768cfefae8b8a6464c0c526d68a63d2ccdc8ff3478a4e825637240c9017"
+      },
+      "name": "array_069",
+      "native_type": "pg_snapshot[]",
+      "nullable": true,
+      "ordinal": 146,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:5039:pg_catalog._pg_snapshot:914e1768cfefae8b8a6464c0c526d68a63d2ccdc8ff3478a4e825637240c9017",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "bits": 32,
+            "family": "integer",
+            "signed": true
+          },
+          "family": "multi_range"
+        },
+        "family": "array"
+      },
+      "name": "array_070",
+      "native_type": "int4multirange[]",
+      "nullable": true,
+      "ordinal": 147,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:6150:pg_catalog._int4multirange:dc2126fc3fe503e993052db714149b26c5bd82bc86c85f18cd707d96d1f33d7d",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "decimal_unbounded"
+          },
+          "family": "multi_range"
+        },
+        "family": "array"
+      },
+      "name": "array_071",
+      "native_type": "nummultirange[]",
+      "nullable": true,
+      "ordinal": 148,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:6151:pg_catalog._nummultirange:caf66a39a2a74e3b095e496eff73a7891ce4d83b661c19f0d33017dd4d0e5f46",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "local_datetime",
+            "fractional_precision": 6
+          },
+          "family": "multi_range"
+        },
+        "family": "array"
+      },
+      "name": "array_072",
+      "native_type": "tsmultirange[]",
+      "nullable": true,
+      "ordinal": 149,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:6152:pg_catalog._tsmultirange:0c77de7167766f4b1ad99e29452ffcd059283b32bf30c4080661327c4bcbc5e5",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "instant",
+            "fractional_precision": 6
+          },
+          "family": "multi_range"
+        },
+        "family": "array"
+      },
+      "name": "array_073",
+      "native_type": "tstzmultirange[]",
+      "nullable": true,
+      "ordinal": 150,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:6153:pg_catalog._tstzmultirange:34cdccf320e0c8c77f0a07e9f9771d26e8bab614b9f2480bf0d13334177b6beb",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "family": "date"
+          },
+          "family": "multi_range"
+        },
+        "family": "array"
+      },
+      "name": "array_074",
+      "native_type": "datemultirange[]",
+      "nullable": true,
+      "ordinal": 151,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:6155:pg_catalog._datemultirange:b114bf95741f552ed81d9467224b35bb9e6f88b7dcb242ed67ef60e388eb5e01",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "element": {
+          "element": {
+            "bits": 64,
+            "family": "integer",
+            "signed": true
+          },
+          "family": "multi_range"
+        },
+        "family": "array"
+      },
+      "name": "array_075",
+      "native_type": "int8multirange[]",
+      "nullable": true,
+      "ordinal": 152,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:6157:pg_catalog._int8multirange:40ac2013736e3d69bf7c4a6d6869d6d8947cbad259b323fa90c25250f5a33377",
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "charset": "UTF8",
+        "family": "text",
+        "length_unit": "characters"
+      },
+      "name": "nullable_marker",
+      "native_type": "text",
+      "nullable": true,
+      "ordinal": 153,
+      "primary_key_ordinal": null,
+      "source_type_identity": "postgresql.pg_type.v1:25:pg_catalog.text:5823306e5a49c98ba5b31c7eb432ee2c7cc6c0a8e63039a1686c298a3b234d01",
+      "unique_constraint_member": false
+    }
+  ],
+  "database": "CDC_test",
+  "effective_cursor": {
+    "display": "0/4CD246A0",
+    "format": "postgresql.lsn.v1",
+    "value": "0/4CD246A0"
+  },
+  "environment_digest": "2a3223f2cf3342a7878f8122949bf9cf5dd30daa0506058f8e327834572fc5e5",
+  "fingerprint": "d59c02d4a10719fc961415574e21ddeb3e29c1e60b34baf12c9549ad3520c566",
+  "schema": "CDC_test",
+  "server_build": "17.11 (Debian 17.11-1.pgdg13+2)",
+  "source": {
+    "id": "postgresql:7684937819144417318:1:16391:Q0RDX3Rlc3Q",
+    "kind": "postgresql",
+    "version": "17.11"
+  },
+  "table": "cdc_pg17_builtin_1792168688664413200"
+}

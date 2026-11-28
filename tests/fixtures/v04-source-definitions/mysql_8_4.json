@@ -1,0 +1,940 @@
+{
+  "codec_version": "mysql-8.4.source-type-mapping.v2",
+  "columns": [
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "id",
+      "native_type": "bigint unsigned",
+      "nullable": false,
+      "ordinal": 0,
+      "primary_key_ordinal": 0,
+      "unique_constraint_member": true
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 8,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "tiny_signed",
+      "native_type": "tinyint",
+      "nullable": true,
+      "ordinal": 1,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 8,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "tiny_unsigned",
+      "native_type": "tinyint unsigned",
+      "nullable": true,
+      "ordinal": 2,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 16,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "small_signed",
+      "native_type": "smallint",
+      "nullable": true,
+      "ordinal": 3,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 16,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "small_unsigned",
+      "native_type": "smallint unsigned",
+      "nullable": true,
+      "ordinal": 4,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 24,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "medium_signed",
+      "native_type": "mediumint",
+      "nullable": true,
+      "ordinal": 5,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 24,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "medium_unsigned",
+      "native_type": "mediumint unsigned",
+      "nullable": true,
+      "ordinal": 6,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "int_signed",
+      "native_type": "int",
+      "nullable": true,
+      "ordinal": 7,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "int_unsigned",
+      "native_type": "int unsigned",
+      "nullable": true,
+      "ordinal": 8,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "integer",
+        "signed": true
+      },
+      "name": "big_signed",
+      "native_type": "bigint",
+      "nullable": true,
+      "ordinal": 9,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "integer",
+        "signed": false
+      },
+      "name": "big_unsigned",
+      "native_type": "bigint unsigned",
+      "nullable": true,
+      "ordinal": 10,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 10,
+        "scale": 0
+      },
+      "name": "decimal_default",
+      "native_type": "decimal(10,0)",
+      "nullable": true,
+      "ordinal": 11,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 10,
+        "scale": 0
+      },
+      "name": "decimal_precision",
+      "native_type": "decimal(10,0)",
+      "nullable": true,
+      "ordinal": 12,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 30,
+        "scale": 6
+      },
+      "name": "decimal_scaled",
+      "native_type": "decimal(30,6)",
+      "nullable": true,
+      "ordinal": 13,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 12,
+        "scale": 2
+      },
+      "name": "decimal_unsigned",
+      "native_type": "decimal(12,2) unsigned",
+      "nullable": true,
+      "ordinal": 14,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 12,
+        "scale": 3
+      },
+      "name": "numeric_alias",
+      "native_type": "decimal(12,3)",
+      "nullable": true,
+      "ordinal": 15,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "float"
+      },
+      "name": "float_plain",
+      "native_type": "float",
+      "nullable": true,
+      "ordinal": 16,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "float"
+      },
+      "name": "float_precision",
+      "native_type": "float",
+      "nullable": true,
+      "ordinal": 17,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "float"
+      },
+      "name": "float_precision_boundary",
+      "native_type": "float",
+      "nullable": true,
+      "ordinal": 18,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "float"
+      },
+      "name": "float_precision_double",
+      "native_type": "double",
+      "nullable": true,
+      "ordinal": 19,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "float"
+      },
+      "name": "float_scaled",
+      "native_type": "float(7,4)",
+      "nullable": true,
+      "ordinal": 20,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "float"
+      },
+      "name": "double_plain",
+      "native_type": "double",
+      "nullable": true,
+      "ordinal": 21,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "float"
+      },
+      "name": "double_precision",
+      "native_type": "double(12,2)",
+      "nullable": true,
+      "ordinal": 22,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "bit_string",
+        "length": 1
+      },
+      "name": "bit_one",
+      "native_type": "bit(1)",
+      "nullable": true,
+      "ordinal": 23,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "bit_string",
+        "length": 64
+      },
+      "name": "bit_wide",
+      "native_type": "bit(64)",
+      "nullable": true,
+      "ordinal": 24,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "date"
+      },
+      "name": "date_value",
+      "native_type": "date",
+      "nullable": true,
+      "ordinal": 25,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "local_datetime",
+        "fractional_precision": 6
+      },
+      "name": "datetime_value",
+      "native_type": "datetime(6)",
+      "nullable": true,
+      "ordinal": 26,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "instant",
+        "fractional_precision": 6
+      },
+      "name": "timestamp_value",
+      "native_type": "timestamp(6)",
+      "nullable": true,
+      "ordinal": 27,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "duration",
+        "fractional_precision": 6
+      },
+      "name": "time_value",
+      "native_type": "time(6)",
+      "nullable": true,
+      "ordinal": 28,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false,
+      "value_domain": "duration_within838_hours"
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "year"
+      },
+      "name": "year_value",
+      "native_type": "year",
+      "nullable": true,
+      "ordinal": 29,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false,
+      "value_domain": "year_zero_or1901_to2155"
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "characters",
+        "max_length": 255
+      },
+      "name": "char_value",
+      "native_type": "char(255)",
+      "nullable": true,
+      "ordinal": 30,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "characters",
+        "max_length": 255
+      },
+      "name": "varchar_value",
+      "native_type": "varchar(255)",
+      "nullable": true,
+      "ordinal": 31,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "bytes",
+        "max_length": 255
+      },
+      "name": "tinytext_value",
+      "native_type": "tinytext",
+      "nullable": true,
+      "ordinal": 32,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "bytes",
+        "max_length": 65535
+      },
+      "name": "text_value",
+      "native_type": "text",
+      "nullable": true,
+      "ordinal": 33,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "bytes",
+        "max_length": 16777215
+      },
+      "name": "mediumtext_value",
+      "native_type": "mediumtext",
+      "nullable": true,
+      "ordinal": 34,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "bytes",
+        "max_length": 4294967295
+      },
+      "name": "longtext_value",
+      "native_type": "longtext",
+      "nullable": true,
+      "ordinal": 35,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 4
+      },
+      "name": "binary_value",
+      "native_type": "binary(4)",
+      "nullable": true,
+      "ordinal": 36,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 32
+      },
+      "name": "varbinary_value",
+      "native_type": "varbinary(32)",
+      "nullable": true,
+      "ordinal": 37,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 255
+      },
+      "name": "tinyblob_value",
+      "native_type": "tinyblob",
+      "nullable": true,
+      "ordinal": 38,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 65535
+      },
+      "name": "blob_value",
+      "native_type": "blob",
+      "nullable": true,
+      "ordinal": 39,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 16777215
+      },
+      "name": "mediumblob_value",
+      "native_type": "mediumblob",
+      "nullable": true,
+      "ordinal": 40,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 4294967295
+      },
+      "name": "longblob_value",
+      "native_type": "longblob",
+      "nullable": true,
+      "ordinal": 41,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "family": "enum",
+        "members": [
+          "alpha",
+          "beta",
+          "gamma"
+        ]
+      },
+      "name": "enum_value",
+      "native_type": "enum('alpha','beta','gamma')",
+      "nullable": true,
+      "ordinal": 42,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "family": "set",
+        "members": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "name": "set_value",
+      "native_type": "set('a','b','c')",
+      "nullable": true,
+      "ordinal": 43,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "json",
+        "profile": {
+          "duplicate_keys": "reject",
+          "normalized": true
+        }
+      },
+      "name": "json_value",
+      "native_type": "json",
+      "nullable": true,
+      "ordinal": 44,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 0,
+        "family": "spatial",
+        "subtype": "*"
+      },
+      "name": "geometry_value",
+      "native_type": "geometry",
+      "nullable": true,
+      "ordinal": 45,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "point"
+      },
+      "name": "point_value",
+      "native_type": "point",
+      "nullable": true,
+      "ordinal": 46,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "linestring"
+      },
+      "name": "linestring_value",
+      "native_type": "linestring",
+      "nullable": true,
+      "ordinal": 47,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "polygon"
+      },
+      "name": "polygon_value",
+      "native_type": "polygon",
+      "nullable": true,
+      "ordinal": 48,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "multipoint"
+      },
+      "name": "multipoint_value",
+      "native_type": "multipoint",
+      "nullable": true,
+      "ordinal": 49,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "multilinestring"
+      },
+      "name": "multilinestring_value",
+      "native_type": "multilinestring",
+      "nullable": true,
+      "ordinal": 50,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "multipolygon"
+      },
+      "name": "multipolygon_value",
+      "native_type": "multipolygon",
+      "nullable": true,
+      "ordinal": 51,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "dimensions": 2,
+        "family": "spatial",
+        "subtype": "geometrycollection"
+      },
+      "name": "geometrycollection_value",
+      "native_type": "geomcollection",
+      "nullable": true,
+      "ordinal": 52,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "utf8mb4_unicode_ci",
+      "generated": false,
+      "logical_type": {
+        "charset": "utf8mb4",
+        "family": "text",
+        "length_unit": "characters",
+        "max_length": 32
+      },
+      "name": "null_marker",
+      "native_type": "varchar(32)",
+      "nullable": true,
+      "ordinal": 53,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "decimal",
+        "precision": 65,
+        "scale": 30
+      },
+      "name": "decimal_max_precision",
+      "native_type": "decimal(65,30)",
+      "nullable": true,
+      "ordinal": 54,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 32,
+        "family": "float"
+      },
+      "name": "float_negative_zero",
+      "native_type": "float",
+      "nullable": true,
+      "ordinal": 55,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "bits": 64,
+        "family": "float"
+      },
+      "name": "double_negative_zero",
+      "native_type": "double",
+      "nullable": true,
+      "ordinal": 56,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "date"
+      },
+      "name": "date_zero",
+      "native_type": "date",
+      "nullable": true,
+      "ordinal": 57,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "local_datetime",
+        "fractional_precision": 6
+      },
+      "name": "datetime_zero",
+      "native_type": "datetime(6)",
+      "nullable": true,
+      "ordinal": 58,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "instant",
+        "fractional_precision": 6
+      },
+      "name": "timestamp_zero",
+      "native_type": "timestamp(6)",
+      "nullable": true,
+      "ordinal": 59,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": "latin1_bin",
+      "generated": false,
+      "logical_type": {
+        "charset": "latin1",
+        "family": "text",
+        "length_unit": "characters",
+        "max_length": 2
+      },
+      "name": "latin1_value",
+      "native_type": "char(2)",
+      "nullable": true,
+      "ordinal": 60,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    },
+    {
+      "collation": null,
+      "generated": false,
+      "logical_type": {
+        "family": "binary",
+        "max_length": 4
+      },
+      "name": "binary_padding",
+      "native_type": "binary(4)",
+      "nullable": true,
+      "ordinal": 61,
+      "primary_key_ordinal": null,
+      "unique_constraint_member": false
+    }
+  ],
+  "database": null,
+  "effective_cursor": {
+    "display": "mysql-bin.000044:5077309",
+    "format": "mysql.binlog.file-position.v1",
+    "value": "bXlzcWwtYmluLjAwMDA0NAAATXk9"
+  },
+  "environment_digest": "8523dfe32b3c2a5f413accb960deb4ea3745c85d33c0995e8d7d3c02b41b63d9",
+  "fingerprint": "8777675719fe4b1381e3f04e6b76d1ff193637d22c07020728ff41dca2233cb0",
+  "schema": "CDC_test",
+  "server_build": "8.4.11",
+  "source": {
+    "id": "431910f1-ab91-11f1-a9ea-0242ac160002",
+    "kind": "mysql",
+    "version": "8.4.11"
+  },
+  "table": "cdc_all_types_6872_1792222754317311800"
+}

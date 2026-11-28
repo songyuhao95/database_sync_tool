@@ -1,0 +1,4727 @@
+{
+  "unsupported": [],
+  "suites": [
+    {
+      "id": "mysql_5_7.v04_manual_rollback_worker_helper",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "web_ui", "--lib", "task_worker::live_v04_recovery_tests::mysql57_manual_rollback_worker_helper_replays_once", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_5_7.v04_post_commit_ack_simulation_worker_helper",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "web_ui", "--lib", "task_worker::live_v04_recovery_tests::mysql57_post_commit_ack_simulation_uses_worker_helper", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_0.v04_manual_rollback_worker_helper",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "web_ui", "--lib", "task_worker::live_v04_recovery_tests::mysql80_manual_rollback_worker_helper_replays_once", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_0.v04_post_commit_ack_simulation_worker_helper",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "web_ui", "--lib", "task_worker::live_v04_recovery_tests::mysql80_post_commit_ack_simulation_uses_worker_helper", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_4.v04_manual_rollback_worker_helper",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "web_ui", "--lib", "task_worker::live_v04_recovery_tests::mysql84_manual_rollback_worker_helper_replays_once", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_4.v04_post_commit_ack_simulation_worker_helper",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "web_ui", "--lib", "task_worker::live_v04_recovery_tests::mysql84_post_commit_ack_simulation_uses_worker_helper", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_5_7.v04_commit_resolution_cursor",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_sink_contract", "mysql57_v04_live_decimal_probe", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_0.v04_commit_resolution_cursor",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_sink_contract", "mysql80_v04_live_decimal_probe", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_4.v04_commit_resolution_cursor",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_sink_contract", "mysql84_v04_live_decimal_probe", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.v04_commit_connection_loss",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "v04_pg15_commit_recovery_live", "pg15_recovers_when_commit_request_or_response_is_lost", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql.v04_commit_resolution_cursor",
+      "mode": "Live",
+      "category": "transaction_recovery",
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "stage_databases": {
+        "Read": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+        "ChangeEvent": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+        "Sql": ["postgresql_15", "postgresql_16", "postgresql_17"]
+      },
+      "args": ["test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_mysql_json_pg_live", "mysql_json_double_bits_to_all_postgresql_sinks_stays_reversible", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_5_7.v04_uuid_primary_key_carrier",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "mysql_v04_sink_contract", "mysql57_v04_live_uuid_primary_key_carrier", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "mysql_8_0.v04_uuid_primary_key_carrier",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "mysql_v04_sink_contract", "mysql80_v04_live_uuid_primary_key_carrier", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "mysql_8_4.v04_uuid_primary_key_carrier",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "mysql_v04_sink_contract", "mysql84_v04_live_uuid_primary_key_carrier", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "mysql_5_7.v04_uuid_singleton_unique_carrier",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "mysql_v04_sink_contract", "mysql57_v04_live_uuid_singleton_unique_carrier", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "mysql_8_0.v04_uuid_singleton_unique_carrier",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "mysql_v04_sink_contract", "mysql80_v04_live_uuid_singleton_unique_carrier", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "mysql_8_4.v04_uuid_singleton_unique_carrier",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "--test", "mysql_v04_sink_contract", "mysql84_v04_live_uuid_singleton_unique_carrier", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "postgresql.v04_uuid_singleton_unique_catalog",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--lib", "schema::tests::postgresql_v04_catalog_proves_only_full_singleton_unique_columns", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "web_ui.v04_all_type_registry_plan_matrix",
+      "mode": "Local",
+      "category": "route_smoke",
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::registry_tests::web_registry_plans_all_captured_types_for_all_six_sink_versions",
+        "--", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "v04.six_version_offline_real_value_matrix",
+      "mode": "Local",
+      "category": "route_smoke",
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_six_version_offline_matrix",
+        "every_live_source_dml_capture_plans_offline_for_six_versioned_sinks", "--", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "connector_matrix.local",
+      "mode": "Local",
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_0",
+        "mysql_8_4",
+        "postgresql_15"
+      ],
+      "stages": [
+        "ChangeEvent",
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_matrix",
+        "local_four_by_four_matrix",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_5_7.events",
+      "mode": "Local",
+      "databases": [
+        "mysql_5_7"
+      ],
+      "stages": [
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_change_event",
+        "mysql_5_7::local_change_event",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_5_7.sql",
+      "mode": "Local",
+      "databases": [
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_sql",
+        "mysql_5_7::local_sql",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_5_7.capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": [
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_capture",
+        "mysql_5_7::live_capture",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.all_types_capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_5_7::live_all_mysql_type_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_5_7.all_types_capture_v04",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_5_7::live_all_mysql_type_v04_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_5_7.v04_declaration_boundaries",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_5_7::live_v04_declaration_boundaries", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_5_7.v04_source_dml",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_source_live",
+        "mysql57_v04_source_dml", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_5_7.visible_type_catalog",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_5_7::live_visible_type_catalog_mapping", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_5_7.apply",
+      "mode": "Live",
+      "category": "sink",
+      "databases": [
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_sql",
+        "mysql_5_7::live_sql",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.events",
+      "mode": "Local",
+      "databases": [
+        "mysql_8_0"
+      ],
+      "stages": [
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_change_event",
+        "mysql_8_0::local_change_event",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_8_0.sql",
+      "mode": "Local",
+      "databases": [
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_sql",
+        "mysql_8_0::local_sql",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_8_0.capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": [
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_capture",
+        "mysql_8_0::live_capture",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.all_types_capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_0"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_0::live_all_mysql_type_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_0.all_types_capture_v04",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_0"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_0::live_all_mysql_type_v04_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_0.v04_declaration_boundaries",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_0"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_0::live_v04_declaration_boundaries", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_0.v04_source_dml",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_0"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_source_live",
+        "mysql80_v04_source_dml", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_0.visible_type_catalog",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_0"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_0::live_visible_type_catalog_mapping", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_0.apply",
+      "mode": "Live",
+      "category": "sink",
+      "databases": [
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_sql",
+        "mysql_8_0::live_sql",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.events",
+      "mode": "Local",
+      "databases": [
+        "mysql_8_4"
+      ],
+      "stages": [
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_change_event",
+        "mysql_8_4::local_change_event",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_8_4.sql",
+      "mode": "Local",
+      "databases": [
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_sql",
+        "mysql_8_4::local_sql",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "mysql_8_4.capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": [
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_capture",
+        "mysql_8_4::live_capture",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.all_types_capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_4"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_4::live_all_mysql_type_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_4.all_types_capture_v04",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_4"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_4::live_all_mysql_type_v04_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_4.v04_declaration_boundaries",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_4"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_4::live_v04_declaration_boundaries", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_4.v04_source_dml",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_4"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_source_live",
+        "mysql84_v04_source_dml", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql.all_types_v04_source_dml",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_source_live",
+        "mysql_three_versions_all_types_v04_source_dml", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_4.visible_type_catalog",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_8_4"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "connector_capture",
+        "mysql_8_4::live_visible_type_catalog_mapping", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_4.apply",
+      "mode": "Live",
+      "category": "sink",
+      "databases": [
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "cdc-binlog-tail",
+        "--test",
+        "connector_sql",
+        "mysql_8_4::live_sql",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "change_event.validation",
+      "mode": "Local",
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_0",
+        "mysql_8_4",
+        "postgresql_15"
+      ],
+      "stages": [
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "change_event",
+        "--lib",
+        "--",
+        "--nocapture"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_15.types",
+      "mode": "Local",
+      "databases": [
+        "postgresql_15"
+      ],
+      "stages": [
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "postgresql_15",
+        "--lib",
+        "types::tests::",
+        "--",
+        "--nocapture"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_15.sql",
+      "mode": "Local",
+      "databases": [
+        "postgresql_15"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "postgresql_15",
+        "--test",
+        "sql_sink",
+        "--",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_16.types",
+      "mode": "Local",
+      "databases": ["postgresql_16"],
+      "stages": ["ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_16", "--test", "source_type_mapping",
+        "--", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_16.sql",
+      "mode": "Local",
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_16", "--test", "sink_adapter",
+        "--", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_17.types",
+      "mode": "Local",
+      "databases": ["postgresql_17"],
+      "stages": ["ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_17", "--test", "source_type_mapping",
+        "--", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_17.sql",
+      "mode": "Local",
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_17", "--test", "sink_adapter",
+        "--", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "v04.multi_table_sink_contract",
+      "mode": "Local",
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_0",
+        "mysql_8_4",
+        "postgresql_15",
+        "postgresql_16",
+        "postgresql_17"
+      ],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test",
+        "v04_integer_sink_contract", "--", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_15.apply",
+      "mode": "Live",
+      "category": "sink",
+      "databases": [
+        "postgresql_15"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "postgresql_15",
+        "--test",
+        "sql_sink",
+        "postgres15_writes_sql_transaction",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.capture_to_mysql",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_0",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "Sql",
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "postgresql_15",
+        "--test",
+        "live_capture",
+        "postgres15_capture_and_apply_to_mysql_sinks",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL84_PORT",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.native_type_apply",
+      "mode": "Live",
+      "category": "sink",
+      "required_for_live_qualified": true,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres15_writes_native_type_values", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"]
+    },
+    {
+      "id": "transaction_recovery.common",
+      "mode": "Recovery",
+      "category": "transaction_recovery",
+      "required_for_live_qualified": false,
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15"],
+      "stages": ["Recovery"],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "task_worker::qualification_recovery_tests::qualification_recovery_matrix",
+        "--",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": []
+    },
+    {
+      "id": "postgresql_15.checkpoint",
+      "mode": "Live",
+      "category": "supporting_live",
+      "required_for_live_qualified": false,
+      "databases": [
+        "postgresql_15"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "postgresql_15",
+        "--test",
+        "sql_sink",
+        "postgres15_checkpoint_and_dml_commit_atomically_across_restart",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": [
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "postgresql_15",
+        "--test",
+        "live_capture",
+        "postgres15_capture_and_replay",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_live_qualification",
+        "postgres16_public_source_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.v04_definition_replay",
+      "mode": "Live",
+      "category": "source",
+      "required_for_live_qualified": true,
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_capture",
+        "postgres16_capture_and_replay", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.v04_expression_index",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_raw_live",
+        "pg16_v04_expression_unique_index_membership_is_unknown", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.capture",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_live_qualification",
+        "postgres17_public_source_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.v04_definition_replay",
+      "mode": "Live",
+      "category": "source",
+      "required_for_live_qualified": true,
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_capture",
+        "postgres17_capture_and_replay", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.builtins",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql15_all_builtin_types_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.all_types_capture_v04",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql15_all_builtin_types_v04_source_capture", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.builtins",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql16_all_builtin_types_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.all_types_capture_v04",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql16_all_builtin_types_v04_source_capture", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.builtins",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql17_all_builtin_types_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.recursive_types",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "live_recursive_capture::postgresql15_recursive_type_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.recursive_types",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "live_recursive_capture::postgresql16_recursive_type_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.recursive_types",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "live_recursive_capture::postgresql17_recursive_type_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.postgis_spatial",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "live_recursive_capture::postgresql15_postgis_geometry_geography_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.all_types_capture_v04",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql17_all_builtin_types_v04_source_capture", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.postgis_spatial",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "live_recursive_capture::postgresql16_postgis_geometry_geography_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.postgis_spatial",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "live_recursive_capture::postgresql17_postgis_geometry_geography_capture", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.postgis_native_sink",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres15_postgis_native_sink", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.postgis_native_sink",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres16_postgis_native_sink", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.postgis_native_sink",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres17_postgis_native_sink", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.spatial_name_probe",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres15_user_defined_spatial_name_probe", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.spatial_name_probe",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres16_user_defined_spatial_name_probe", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.spatial_name_probe",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres17_user_defined_spatial_name_probe", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.apply",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_live_qualification",
+        "postgres16_public_sink_apply", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.apply",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_live_qualification",
+        "postgres17_public_sink_apply", "--", "--ignored", "--exact", "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.native_type_apply",
+      "mode": "Live",
+      "category": "sink",
+      "required_for_live_qualified": true,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres16_writes_native_type_values", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"]
+    },
+    {
+      "id": "postgresql_17.native_type_apply",
+      "mode": "Live",
+      "category": "sink",
+      "required_for_live_qualified": true,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": ["test", "--locked", "-p", "postgresql_15", "--test", "sql_sink", "postgres17_writes_native_type_values", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"],
+      "required_env": ["PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"]
+    },
+    {
+      "id": "postgresql_16.checkpoint",
+      "mode": "Live",
+      "category": "supporting_live",
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "sql_sink",
+        "postgres16_checkpoint_and_dml_commit_atomically_across_restart", "--", "--ignored",
+        "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.checkpoint",
+      "mode": "Live",
+      "category": "supporting_live",
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "sql_sink",
+        "postgres17_checkpoint_and_dml_commit_atomically_across_restart", "--", "--ignored",
+        "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.checkpoint_row_type_dependency",
+      "mode": "Live",
+      "category": "supporting_live",
+      "required_for_live_qualified": true,
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "sql_sink",
+        "postgres15_checkpoint_open_preserves_referenced_log_info_row_type", "--", "--ignored",
+        "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.checkpoint_row_type_dependency",
+      "mode": "Live",
+      "category": "supporting_live",
+      "required_for_live_qualified": true,
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "sql_sink",
+        "postgres16_checkpoint_open_preserves_referenced_log_info_row_type", "--", "--ignored",
+        "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.checkpoint_row_type_dependency",
+      "mode": "Live",
+      "category": "supporting_live",
+      "required_for_live_qualified": true,
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "sql_sink",
+        "postgres17_checkpoint_open_preserves_referenced_log_info_row_type", "--", "--ignored",
+        "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.representation_carriers",
+      "mode": "Live",
+      "category": "sink",
+      "required_for_live_qualified": true,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_sink_representation_carriers",
+        "postgresql15_sink_representation_carriers_live_qualification", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"]
+    },
+    {
+      "id": "postgresql_16.representation_carriers",
+      "mode": "Live",
+      "category": "sink",
+      "required_for_live_qualified": true,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_16"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_sink_representation_carriers",
+        "postgresql16_sink_representation_carriers_live_qualification", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"]
+    },
+    {
+      "id": "postgresql_17.representation_carriers",
+      "mode": "Live",
+      "category": "sink",
+      "required_for_live_qualified": true,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "postgresql_sink_representation_carriers",
+        "postgresql17_sink_representation_carriers_live_qualification", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"]
+    },
+    {
+      "id": "postgresql_15.capability_invalidation",
+      "mode": "Live",
+      "category": "capability_invalidation",
+      "required_for_live_qualified": true,
+      "databases": [
+        "mysql_5_7",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "tests::runtime_tests::live_postgresql15_target_schema_change_invalidates_saved_plan",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.representation_carriers",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_sink_representation_carriers",
+        "mysql_5_7_live_representation_readback_and_checkpoint", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_0.representation_carriers",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_sink_representation_carriers",
+        "mysql_8_0_live_representation_readback_and_checkpoint", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_8_4.representation_carriers",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_sink_representation_carriers",
+        "mysql_8_4_live_representation_readback_and_checkpoint", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql.all_types_snapshot_round_trip",
+      "mode": "Live",
+      "category": "source",
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "stages": ["Read", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "snapshot_integration",
+        "snapshot_all_mysql_native_types_round_trip", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": ["CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_PASSWORD"]
+    },
+    {
+      "id": "mysql_5_7.web_same_version_all_types",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["mysql_5_7"],
+      "databases": ["mysql_5_7"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_mysql57_same_version_all_types",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL57_SINK_HOST", "CDC_MYSQL57_SINK_PORT", "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_0.web_same_version_all_types",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["mysql_8_0"],
+      "databases": ["mysql_8_0"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_mysql80_same_version_all_types",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL80_SINK_HOST", "CDC_MYSQL80_SINK_PORT", "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_4.web_same_version_all_types",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["mysql_8_4"],
+      "databases": ["mysql_8_4"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_mysql84_same_version_all_types",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL84_SINK_HOST", "CDC_MYSQL84_SINK_PORT", "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql.dynamic_types_all_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql_dynamic_types_write_to_every_sink_version", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql.all_types_v04_target_schema",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_all_type_target_schema_live",
+        "all_mysql_type_recommendations_create_and_probe_on_every_sink_version", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.all_types_v04_target_schema",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_all_type_target_schema_live",
+        "all_postgresql_type_recommendations_create_and_probe_on_every_sink_version", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.all_types_v04_insert_to_postgresql_16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15", "postgresql_16"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "stage_databases": {
+        "Read": ["postgresql_15"],
+        "ChangeEvent": ["postgresql_15"],
+        "Sql": ["postgresql_16"]
+      },
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql15_all_builtin_types_v04_insert_to_postgresql16_sink", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.all_types_v04_insert_to_postgresql_17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_17"],
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "stage_databases": {
+        "Read": ["postgresql_17"],
+        "ChangeEvent": ["postgresql_17"],
+        "Sql": ["postgresql_17"]
+      },
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql17_all_builtin_types_v04_insert_to_postgresql17_sink", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.all_types_v04_insert_to_all_postgresql_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql_all_builtin_types_v04_insert_to_all_postgresql_sinks", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.builtin_v04_dml_from_postgresql",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "stage_databases": {
+        "Read": ["postgresql_15", "postgresql_16", "postgresql_17"],
+        "ChangeEvent": ["postgresql_15", "postgresql_16", "postgresql_17"],
+        "Sql": ["postgresql_15"]
+      },
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql_all_builtin_types_v04_to_postgresql15_sink", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.builtin_interval_v04_to_all_postgresql_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_17"],
+      "databases": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql17_builtin_interval_v04_to_all_postgresql_sinks", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql.all_types_v04_insert_to_mysql_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "stage_databases": {
+        "Read": ["postgresql_15", "postgresql_16", "postgresql_17"],
+        "ChangeEvent": ["postgresql_15", "postgresql_16", "postgresql_17"],
+        "Sql": ["mysql_5_7", "mysql_8_0", "mysql_8_4"]
+      },
+      "args": [
+        "test", "--locked", "-p", "postgresql_15", "--test", "live_builtin_capture",
+        "postgresql_all_builtin_types_v04_insert_to_mysql_sinks", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD",
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql.all_types_v04_dml_to_distinct_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "stage_databases": {
+        "Read": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+        "ChangeEvent": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+        "Sql": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"]
+      },
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_mysql_all_types_six_sinks_live",
+        "mysql_full_type_dml_applies_to_distinct_sinks", "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT", "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql.integer_boundaries_v04_all_distinct_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_mysql_integer_six_sinks_live",
+        "mysql_integer_boundary_values_from_three_sources_to_distinct_sinks", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql.json_double_v04_to_postgresql_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_mysql_json_pg_live",
+        "mysql_json_double_bits_to_all_postgresql_sinks_stays_reversible", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.numeric_boolean_uuid_v04_all_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_numeric_six_sinks_live",
+        "pg_numeric_uuid_boolean_v04_from_three_sources_to_six_sinks_round_trip", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.dynamic_types_v04_six_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_dynamic_six_sinks_live",
+        "recursive_dynamic_v04_insert_update_delete_to_all_sinks", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "mysql_5_7.v04_offset_time_carrier",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["mysql_5_7"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_sink_contract",
+        "mysql57_v04_live_offset_time_carrier", "--", "--ignored", "--exact", "--nocapture"
+      ],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_0.v04_offset_time_carrier",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["mysql_8_0"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_sink_contract",
+        "mysql80_v04_live_offset_time_carrier", "--", "--ignored", "--exact", "--nocapture"
+      ],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_8_4.v04_offset_time_carrier",
+      "mode": "Live",
+      "category": "sink",
+      "databases": ["mysql_8_4"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "mysql_v04_sink_contract",
+        "mysql84_v04_live_offset_time_carrier", "--", "--ignored", "--exact", "--nocapture"
+      ],
+      "required_env": ["CDC_MYSQL_HOST", "CDC_MYSQL84_PORT", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql.money_v04_pg16_to_pg15",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_raw_live",
+        "pg16_money_v04_to_pg15_verified_source_representation", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.money_v04_pg16_to_pg17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_raw_live",
+        "pg16_money_v04_to_pg17_verified_source_representation", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.money_v04_pg15_to_pg16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15", "postgresql_16"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_raw_live",
+        "pg15_money_v04_to_pg16_verified_source_representation", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql.money_v04_pg16_to_mysql_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16", "mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "stages": ["Read", "ChangeEvent", "Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg_raw_mysql_live",
+        "pg16_money_v04_to_all_mysql_sinks_preserves_source_representation", "--", "--ignored", "--exact",
+        "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_TEST_PASSWORD",
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.web_all_builtin_types_self_sink",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_all_builtin_types_to_postgresql15_carriers",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.web_dynamic_enum_runtime_assessment",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_dynamic_enum_runtime_assessment",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.web_boolean_runtime_assessment",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_boolean_type_runtime_assessment",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.web_dynamic_enum_runtime_assessment",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql16_dynamic_enum_runtime_assessment",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.web_28_field_source_recovery_assessment",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_28_field_runtime_assessment_after_source_reconnect",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_16.web_all_builtin_types_self_sink",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql16_all_builtin_types_to_postgresql16_carriers",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.web_dynamic_enum_runtime_assessment",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_17"],
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql17_dynamic_enum_runtime_assessment",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.web_all_builtin_types_self_sink",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_17"],
+      "databases": ["postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql17_all_builtin_types_to_postgresql17_carriers",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.web_dynamic_types_all_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_dynamic_types_to_all_sinks",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_16.web_dynamic_types_all_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql16_dynamic_types_to_all_sinks",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_17.web_dynamic_types_all_sinks",
+      "mode": "Live",
+      "category": "route_smoke",
+      "source_fixtures": ["postgresql_17"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Sql", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql17_dynamic_types_to_all_sinks",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": true
+    },
+    {
+      "id": "postgresql_15.web_sink",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": [
+        "postgresql_15"
+      ],
+      "stages": [
+        "Sql"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "tests::runtime_tests::live_web_mysql57_to_postgresql15_full_incremental_and_resume",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.web_v04_field_preview_api_assessment",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["mysql_5_7", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_v04_field_preview_api_reports_recommendation_and_target_mismatch",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_numeric_boolean_preview_api",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_numeric_boolean_preview_reports_catalog_match_and_mismatch",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_uuid_text_binary_bit_preview_api",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_uuid_text_binary_bit_preview_reports_catalog_boundaries",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_enum_json_xml_preview_api",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_enum_json_xml_preview_distinguishes_native_and_carriers",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.canonical_json_xml_apply_readback",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg15_documents_live",
+        "pg16_canonical_json_xml_to_pg15_applies_and_reads_back",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.canonical_temporal_apply_readback",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg15_temporal_live",
+        "pg16_canonical_temporal_values_apply_and_read_back_on_pg15",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_temporal_preview_api",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_temporal_preview_reports_native_representations",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.six_source_spatial_network_target_probe",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4", "postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_all_type_target_schema_live",
+        "six_source_type_recommendations_probe_postgresql15",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.canonical_spatial_network_apply_readback",
+      "mode": "Live",
+      "category": "sink",
+      "source_fixtures": ["mysql_8_4", "postgresql_16"],
+      "databases": ["postgresql_15"],
+      "stages": ["Sql"],
+      "args": [
+        "test", "--locked", "-p", "cdc-binlog-tail", "--test", "v04_pg15_spatial_network_live",
+        "--", "--ignored", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_spatial_network_preview_api",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_spatial_network_preview_distinguishes_native_and_carrier",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_recursive_preview_api",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_recursive_preview_reports_carriers_and_blocks_conflicts",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD", "PG_CDC_HOST", "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "postgresql_15.web_v04_field_preview_api_mysql80_logical_carrier",
+      "mode": "Live",
+      "category": "route_smoke",
+      "databases": ["postgresql_15", "mysql_8_0"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--no-default-features", "--lib",
+        "tests::runtime_tests::live_web_postgresql15_numeric_negative_scale_to_mysql80_preview_api",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD", "CDC_MYSQL_HOST", "CDC_MYSQL80_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ],
+      "required_for_live_qualified": false
+    },
+    {
+      "id": "mysql_5_7.web_all_native_types_to_mysql_8_0",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql57_all_native_types_to_mysql80_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL80_PORT"
+      ]
+    },
+    {
+      "id": "mysql_5_7.web_all_native_types_to_mysql_8_4",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql57_all_native_types_to_mysql84_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL84_PORT"
+      ]
+    },
+    {
+      "id": "mysql_5_7.web_all_native_types_to_postgresql_15",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql57_all_native_types_to_postgresql15",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.web_all_native_types_to_postgresql_16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql57_all_native_types_to_postgresql16",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.web_all_native_types_to_postgresql_17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql57_all_native_types_to_postgresql17",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.web_all_native_types_to_mysql_5_7",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql80_all_native_types_to_mysql57_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL57_PORT"
+      ]
+    },
+    {
+      "id": "mysql_8_0.web_all_native_types_to_mysql_8_4",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql80_all_native_types_to_mysql84_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL84_PORT"
+      ]
+    },
+    {
+      "id": "mysql_8_0.web_all_native_types_to_postgresql_15",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql80_all_native_types_to_postgresql15",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.web_all_native_types_to_postgresql_16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql80_all_native_types_to_postgresql16",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.web_all_native_types_to_postgresql_17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql80_all_native_types_to_postgresql17",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.web_all_native_types_to_mysql_5_7",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql84_all_native_types_to_mysql57_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL57_PORT"
+      ]
+    },
+    {
+      "id": "mysql_8_4.web_all_native_types_to_mysql_8_0",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql84_all_native_types_to_mysql80_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL80_PORT"
+      ]
+    },
+    {
+      "id": "mysql_8_4.web_all_native_types_to_postgresql_15",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql84_all_native_types_to_postgresql15",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.web_all_native_types_to_postgresql_16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql84_all_native_types_to_postgresql16",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.web_all_native_types_to_postgresql_17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_mysql84_all_native_types_to_postgresql17",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.web_all_builtin_types_to_mysql_5_7",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_15"
+      ],
+      "databases": [
+        "postgresql_15",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql15_all_builtin_types_to_mysql57_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_15.web_all_builtin_types_to_mysql_8_0",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_15"
+      ],
+      "databases": [
+        "postgresql_15",
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql15_all_builtin_types_to_mysql80_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_15.web_all_builtin_types_to_mysql_8_4",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_15"
+      ],
+      "databases": [
+        "postgresql_15",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql15_all_builtin_types_to_mysql84_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_15.web_all_builtin_types_to_postgresql_16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_15"
+      ],
+      "databases": [
+        "postgresql_15",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql15_all_builtin_types_to_postgresql16_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.web_all_builtin_types_to_postgresql_17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_15"
+      ],
+      "databases": [
+        "postgresql_15",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql15_all_builtin_types_to_postgresql17_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.web_all_builtin_types_to_mysql_5_7",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_16"
+      ],
+      "databases": [
+        "postgresql_16",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql16_all_builtin_types_to_mysql57_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_16.web_all_builtin_types_to_mysql_8_0",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_16"
+      ],
+      "databases": [
+        "postgresql_16",
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql16_all_builtin_types_to_mysql80_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_16.web_all_builtin_types_to_mysql_8_4",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_16"
+      ],
+      "databases": [
+        "postgresql_16",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql16_all_builtin_types_to_mysql84_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_16.web_all_builtin_types_to_postgresql_15",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_16"
+      ],
+      "databases": [
+        "postgresql_16",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql16_all_builtin_types_to_postgresql15_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.web_all_builtin_types_to_postgresql_17",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_16"
+      ],
+      "databases": [
+        "postgresql_16",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql16_all_builtin_types_to_postgresql17_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.web_all_builtin_types_to_mysql_5_7",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_17"
+      ],
+      "databases": [
+        "postgresql_17",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql17_all_builtin_types_to_mysql57_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL57_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_17.web_all_builtin_types_to_mysql_8_0",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_17"
+      ],
+      "databases": [
+        "postgresql_17",
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql17_all_builtin_types_to_mysql80_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL80_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_17.web_all_builtin_types_to_mysql_8_4",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_17"
+      ],
+      "databases": [
+        "postgresql_17",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql17_all_builtin_types_to_mysql84_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD",
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "CDC_MYSQL84_PORT"
+      ]
+    },
+    {
+      "id": "postgresql_17.web_all_builtin_types_to_postgresql_15",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_17"
+      ],
+      "databases": [
+        "postgresql_17",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql17_all_builtin_types_to_postgresql15_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.web_all_builtin_types_to_postgresql_16",
+      "mode": "Live",
+      "category": "route_smoke",
+      "required_for_live_qualified": true,
+      "source_fixtures": [
+        "postgresql_17"
+      ],
+      "databases": [
+        "postgresql_17",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Read",
+        "ChangeEvent",
+        "Sql",
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--no-default-features",
+        "--lib",
+        "tests::runtime_tests::live_web_postgresql17_all_builtin_types_to_postgresql16_carriers",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql.v04_web_source_capture",
+      "mode": "Live",
+      "category": "source",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "databases": ["mysql_5_7", "mysql_8_0", "mysql_8_4"],
+      "stages": ["Read", "ChangeEvent", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "task_worker::live_v04_capture_tests::live_web_mysql_capture_publishes_v04_definition_bound_transactions",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql.v04_web_source_capture",
+      "mode": "Live",
+      "category": "source",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "databases": ["postgresql_15", "postgresql_16", "postgresql_17"],
+      "stages": ["Read", "ChangeEvent", "Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "task_worker::live_v04_capture_tests::live_web_postgresql_capture_publishes_v04_definition_bound_transactions",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER", "PG_CDC_READER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER", "PG_CDC16_READER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER", "PG_CDC17_READER_USER", "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.v04_web_preview_to_mysql_8_0",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["mysql_5_7"],
+      "databases": ["mysql_5_7", "mysql_8_0"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql57_to_mysql80_all_native_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL57_PORT", "CDC_MYSQL80_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.v04_web_preview_to_postgresql_15",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["mysql_8_4"],
+      "databases": ["mysql_8_4", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql84_to_postgresql15_all_native_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST", "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER", "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.v04_web_preview_to_mysql_8_4",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql57_to_mysql84_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.v04_web_preview_to_postgresql_15",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql57_to_postgresql15_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.v04_web_preview_to_postgresql_16",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql57_to_postgresql16_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_5_7.v04_web_preview_to_postgresql_17",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_5_7"
+      ],
+      "databases": [
+        "mysql_5_7",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql57_to_postgresql17_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.v04_web_preview_to_mysql_5_7",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql80_to_mysql57_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.v04_web_preview_to_mysql_8_4",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "mysql_8_4"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql80_to_mysql84_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.v04_web_preview_to_postgresql_15",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "postgresql_15"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql80_to_postgresql15_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC_HOST",
+        "PG_CDC_PORT",
+        "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER",
+        "PG_CDC_WRITER_USER",
+        "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.v04_web_preview_to_postgresql_16",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql80_to_postgresql16_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_0.v04_web_preview_to_postgresql_17",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_0"
+      ],
+      "databases": [
+        "mysql_8_0",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql80_to_postgresql17_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.v04_web_preview_to_mysql_5_7",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "mysql_5_7"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql84_to_mysql57_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL57_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.v04_web_preview_to_mysql_8_0",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "mysql_8_0"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql84_to_mysql80_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL80_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.v04_web_preview_to_postgresql_16",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "postgresql_16"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql84_to_postgresql16_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC16_HOST",
+        "PG_CDC16_PORT",
+        "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER",
+        "PG_CDC16_WRITER_USER",
+        "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "mysql_8_4.v04_web_preview_to_postgresql_17",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": [
+        "mysql_8_4"
+      ],
+      "databases": [
+        "mysql_8_4",
+        "postgresql_17"
+      ],
+      "stages": [
+        "Web"
+      ],
+      "args": [
+        "test",
+        "--locked",
+        "-p",
+        "web_ui",
+        "--lib",
+        "tests::runtime_tests::live_v04_web_preview_mysql84_to_postgresql17_all_native_fields",
+        "--",
+        "--ignored",
+        "--exact",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "required_env": [
+        "CDC_MYSQL_HOST",
+        "CDC_MYSQL84_PORT",
+        "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD",
+        "CDC_MYSQL_WRITER_USER",
+        "CDC_MYSQL_WRITER_PASSWORD",
+        "PG_CDC17_HOST",
+        "PG_CDC17_PORT",
+        "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER",
+        "PG_CDC17_WRITER_USER",
+        "PG_CDC17_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.v04_web_preview_to_postgresql_16",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15", "postgresql_16"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_postgresql15_to_postgresql16_all_builtin_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD",
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.v04_web_preview_to_mysql_8_0",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16", "mysql_8_0"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_postgresql16_to_mysql80_all_builtin_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "CDC_MYSQL_HOST", "CDC_MYSQL80_PORT", "CDC_MYSQL_READER_USER",
+        "CDC_MYSQL_READER_PASSWORD", "CDC_MYSQL_WRITER_USER", "CDC_MYSQL_WRITER_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_15.v04_web_preview_to_postgresql_15",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["postgresql_15"],
+      "databases": ["postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_postgresql15_to_postgresql15_all_builtin_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_16.v04_web_preview_to_postgresql_15",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["postgresql_16"],
+      "databases": ["postgresql_16", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_postgresql16_to_postgresql15_all_builtin_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC16_HOST", "PG_CDC16_PORT", "PG_CDC16_ADMIN_USER",
+        "PG_CDC16_READER_USER", "PG_CDC16_WRITER_USER", "PG_CDC16_TEST_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ]
+    },
+    {
+      "id": "postgresql_17.v04_web_preview_to_postgresql_15",
+      "mode": "Live",
+      "category": "v04_web_preview",
+      "required_for_live_qualified": false,
+      "source_fixtures": ["postgresql_17"],
+      "databases": ["postgresql_17", "postgresql_15"],
+      "stages": ["Web"],
+      "args": [
+        "test", "--locked", "-p", "web_ui", "--lib",
+        "tests::runtime_tests::live_v04_web_preview_postgresql17_to_postgresql15_all_builtin_fields",
+        "--", "--ignored", "--exact", "--nocapture", "--test-threads=1"
+      ],
+      "required_env": [
+        "PG_CDC17_HOST", "PG_CDC17_PORT", "PG_CDC17_ADMIN_USER",
+        "PG_CDC17_READER_USER", "PG_CDC17_WRITER_USER", "PG_CDC17_TEST_PASSWORD",
+        "PG_CDC_HOST", "PG_CDC_PORT", "PG_CDC_ADMIN_USER",
+        "PG_CDC_READER_USER", "PG_CDC_WRITER_USER", "PG_CDC_TEST_PASSWORD"
+      ]
+    }
+  ]
+}
